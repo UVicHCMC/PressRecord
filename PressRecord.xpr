@@ -333,7 +333,7 @@
                         <scenarioAssociation-array>
                             <scenarioAssociation>
                                 <field name="url">
-                                    <String>xml/data/wip/norwoodSuite2017CheckingIn00007.xml</String>
+                                    <String>xml/data/norwoodSuite2017ResettingTheRouter00013.xml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
@@ -353,7 +353,7 @@
                             </scenarioAssociation>
                             <scenarioAssociation>
                                 <field name="url">
-                                    <String>xml/data/norwoodSuite2017ResettingTheRouter00013.xml</String>
+                                    <String>xml/data/wip/norwoodSuite2017CheckingIn00007.xml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>

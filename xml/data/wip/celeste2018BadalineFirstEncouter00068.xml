@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../sch/PressRecord.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<?xml-model href="../sch/PressRecord.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?> 
+<gameplayRecord xmlns="http://hcmc.uvic.ca/ns/PressRecord" xml:id="celeste2018BadalineFirstEncounter00068" status="Complete"> <!-- use status to record the metadata record status -->
+   <platformEdition>
+      <title>Celeste</title>
+      <release type="rtInitOrOrigRelease" year="2018"/> <!-- a release can have multiple types separated by whitespace, but only one release per record -->
+      <platforms>
+         <platform>Nintendo Switch</platform>
+      </platforms>
+      <engines>
+         <engine>Custom-built engine</engine>
+         <!-- need to update the schema: the devs write, "FNA and MonoGame are ports of XNA, and we use them to build the game cross-platform (Mac/Linux/Consoles). We could cut out XNA entirely and just use FNA for PC versions, but haven’t felt the need to yet." -->
+      </engines>
+      <developers>
+         <developer>Maddy Makes Games</developer>
+         <developerLocation>Canada / British Columbia</developerLocation>
+      </developers>
+      <publishers>
+         <publisher type="pclIndie" >Maddy Makes Games</publisher>
+         <!-- it was also self-published; ask Illya how to add this alongside "indie" to publisher type" --> 
+      </publishers>
+      <platformEditionNote>Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
+   </platformEdition>
+   <gameplayFile length="02:21" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
+      <clipTitle>First Encounter and Chase Sequence with Part of Me / Badaline </clipTitle>
+      <commentaryTypes>
+         <commentaryType>No commentary</commentaryType>
+      </commentaryTypes>
+      <chatTypes>
+         <chatType>No chat</chatType>
+      </chatTypes>
+      <gameplayAttribution>Jentery Sayers</gameplayAttribution>
+      <metadataAttribution>Maya Roddick</metadataAttribution>
+      <metadataAttribution>Beckett Sayers</metadataAttribution>
+      <metadataAttribution>Jentery Sayers</metadataAttribution>
+      <metadataAttribution>Izzy Tobias</metadataAttribution>
+      <filename>celeste2018BadalineFirstEncounter00068.mp4</filename> <!--Video clip filename. Must match the XML file name except for the file type/extension--> 
+      <gameplayFileNote></gameplayFileNote>
+   </gameplayFile>
+   <gameplaySettings>
+      <inputDevices>
+         <inputDevice>Gamepad / joypad</inputDevice>
+      </inputDevices>
+      <connectivityTypes>
+         <connectivityType>Offline</connectivityType>
+      </connectivityTypes>
+      <numPlayers>1</numPlayers> <!-- Must be a number OR either '11-50' or '51 or more' -->
+      <gameplayModes>
+         <gameplayMode>Default</gameplayMode>
+      </gameplayModes>
+      <language>English</language>
+      <accessibilityFeatures>
+         <accessibilityFeature></accessibilityFeature>         
+      </accessibilityFeatures>
+      <mods></mods>
+      <gameplaySettingsNote>The game was played using a Nintendo Pro Controller.</gameplaySettingsNote>
+   </gameplaySettings>
+   <gameplayFootage>
+      <playTypes>
+         <playType>Single-player</playType>
+         <playType>Player versus environment (PvE)</playType>
+      </playTypes>
+      <gameplayGenres>
+         <gameplayGenre>Adventure / story-driven</gameplayGenre>
+         <gameplaySubgenre>Platformer / precision platformer</gameplaySubgenre>
+         <gameplaySubgenre>Mechanical puzzle</gameplaySubgenre>
+      </gameplayGenres>
+      <narrativeGenres>
+         <narrativeGenre>Adventure</narrativeGenre>
+         <narrativeSubgenre>Psychological</narrativeSubgenre>
+         <narrativeSubgenre>Coming-of-age / Bildungsroman</narrativeSubgenre>
+         <narrativeSubgenre>Young adult / teen drama</narrativeSubgenre>
+         <narrativeSubgenre>Supernatural</narrativeSubgenre>
+      </narrativeGenres>
+      <dimensionsPerspectives>
+         <dimensionPerspective>3rd-person / third-person</dimensionPerspective>
+         <dimensionPerspective>2D</dimensionPerspective>
+      </dimensionsPerspectives>
+      <locations>
+         <location>Canada</location>
+         <location>Fictional</location>
+      </locations>
+      <timePeriods>
+         <timePeriod>Contemporary</timePeriod>
+      </timePeriods>
+      <biomes>
+         <biome>Mountains</biome>
+         <biome>Tundra / snow / ice</biome>
+         <biome>Ruins</biome>
+      </biomes>
+      <builtEnvs>
+         <builtEnv>Castle / fortress</builtEnv>
+      </builtEnvs>
+      <transportModes>
+         <transportMode>Walking</transportMode>
+         <transportMode>Running</transportMode>
+      </transportModes>
+      <items>
+         <item>Fruit / fruit product</item>
+         <item>Collectible</item>
+      </items>
+      <atmospheres>
+         <atmosphere>Dangerous</atmosphere>
+         <atmosphere>Eerie</atmosphere>  
+         <atmosphere>Rigid</atmosphere> 
+         <atmosphere>Snarky</atmosphere>
+         <atmosphere>Ominous</atmosphere>  
+         <atmosphere>Haunting</atmosphere>
+      </atmospheres>
+      <playerCharacters>
+         <playerCharacter>Adult (implicit)</playerCharacter>
+         <playerCharacter>Canadian (explicit)</playerCharacter>
+         <playerCharacter>Female (explicit)</playerCharacter>
+         <playerCharacter>North American (explicit)</playerCharacter>
+         <playerCharacter>PC can die (explicit)</playerCharacter>
+         <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
+         <playerCharacter>Trans (implicit)</playerCharacter>
+         <playerCharacter>White (explicit)</playerCharacter>
+         <playerCharacterNames>Madeline</playerCharacterNames>
+      </playerCharacters>  
+      <nonPlayerCharacters>
+         <nonPlayerCharacter>Enemy / hostile (explicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>NPC cannot die (explicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>NPC has purple hair (explicit)</nonPlayerCharacter>
+         <nonPlayerCharacterNames>Badaline</nonPlayerCharacterNames>
+         <nonPlayerCharacterNames>Part of You</nonPlayerCharacterNames>
+         <nonPlayerCharacterNames>Part of Me</nonPlayerCharacterNames>
+      </nonPlayerCharacters>
+      <mechanics>
+         <mechanic>Falling</mechanic>
+         <mechanic>Jumping</mechanic>
+         <mechanic>Moving</mechanic>
+         <mechanic>Talking / speaking</mechanic>
+         <!-- Need to add Dashing to the schema -->
+      </mechanics>
+      <timekeepingTypes>
+         <timekeepingType>Real-time</timekeepingType>
+      </timekeepingTypes>
+      <progressionTypes>
+         <progressionType>Checkpoint</progressionType>
+         <progressionType>Collectible</progressionType>
+         <progressionType>Cutscene / live-action cutscene</progressionType>
+         <progressionType>Death</progressionType>
+         <progressionType>Embedded story</progressionType>
+         <progressionType>Level complete</progressionType>
+         <progressionType>Respawning</progressionType>
+         <progressionType>Vertical movement</progressionType>
+         <progressionType>Horizontal movement</progressionType>
+      </progressionTypes>
+      <themes>
+         <theme>2SLGBTQIA+ cultures and communities</theme>
+         <theme>Trans cultures and communities</theme> 
+         <theme>Alter-ego</theme> 
+         <theme>Dreams / hopes</theme> 
+         <theme>Perseverance</theme> 
+         <theme>Personal growth / maturity</theme> 
+         <theme>Health / healing / medicine</theme>
+         <theme>Gender / gender expression</theme>
+         <theme>Identity / self-image</theme>
+         <!-- transphobia too? -->
+      </themes>
+      <assets>
+         <asset>Original soundtrack</asset>
+         <asset>Character dialogue / speech</asset>
+         <asset>Text boxes</asset>
+         <asset>Adaptive music</asset>
+         <asset>Idle animation</asset>
+         <asset>Icons / buttons</asset>
+         <asset>Foliage / terrain</asset>
+         <asset>Character art</asset>
+         <asset>Character portrait</asset>
+         <asset>Environment art / scenery</asset>
+         <asset>Fonts / typography</asset>
+         <asset>Items / clothes / equipment</asset>
+         <asset>Sprites</asset>
+      </assets>
+      <styles>
+         <style>Flat / superflat</style>
+         <style>Low fidelity / lo-fi</style>
+         <style>Pixel art</style>
+         <style>Cartoon / anime</style>
+      </styles>
+      <interfaces>
+         <interface>Button prompt (contextual)</interface>
+         <interface>Map / area map / world map</interface>
+         <interface>Stage / level select</interface>
+         <interface>Mode select screen</interface>
+      </interfaces>
+      <experiences>
+         <experience></experience>
+      </experiences>
+      <transactions>
+         <transaction>No transaction</transaction>
+      </transactions>
+      <metagamingTypes>
+         <metagamingType></metagamingType>
+      </metagamingTypes>
+      <tropes>
+          <gameplayTrope></gameplayTrope>
+         <environmentTrope></environmentTrope>
+         <progressionTrope></progressionTrope>
+         <narrativeTrope></narrativeTrope>
+         <characterTrope></characterTrope>
+      </tropes>
+      <contentWarning></contentWarning>
+         <gameplayFootageNote>Badeline is the sole character who breaks free from the confinement of the speech textbox. </gameplayFootageNote>
+   </gameplayFootage>
+   <gameplayInstruction>
+      <gameStudiesTopics>
+         <gameStudiesTopic></gameStudiesTopic>
+      </gameStudiesTopics>
+      <mediaStudiesTopics>        
+         <mediaStudiesTopic></mediaStudiesTopic>
+      </mediaStudiesTopics>
+      <gameplayInstructionNote></gameplayInstructionNote>
+   </gameplayInstruction>
+</gameplayRecord>

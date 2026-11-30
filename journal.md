@@ -2,6 +2,10 @@
 
 Jentery, RAs, and the HCMC maintain this journal for the [Press Record](https://uvicpraxis.github.io/pressrecord.html) project. 
 
+## 29 Nov 2026: Jentery
+
+I added two new XML records for *Celeste*. 
+
 ## 25 Nov 2026: Jentery 
 
 I updated workflow.md, schemaRevisions.md, the ODD, and the XML template. I also started using SSH to push gameplay videos to our UVic server space, and I completed all eight XML records for the *Norwood Suite*. 

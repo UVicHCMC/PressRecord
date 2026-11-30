@@ -1,1 +1,1 @@
-This is the subfolder for "second pass" XML records.
+This is the subfolder for "work-in-progress" XML records.
