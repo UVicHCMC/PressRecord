@@ -40,7 +40,7 @@
    </gameplayFile>
    <gameplaySettings>
       <inputDevices>
-         <inputDevice>Gamepad</inputDevice>
+         <inputDevice>Gamepad / joypad</inputDevice>
       </inputDevices>
       <connectivityTypes>
          <connectivityType>Offline</connectivityType>
@@ -61,12 +61,12 @@
    <gameplayFootage>
       <playTypes>
          <playType>Single-player</playType>
-         <playType>Player versus environment (PvE)</playType>
       </playTypes>
       <gameplayGenres>
          <gameplayGenre>Adventure / story-driven</gameplayGenre>
          <gameplaySubgenre>Platformer / precision platformer</gameplaySubgenre>
-         <gameplaySubgenre>Mechanical puzzle</gameplaySubgenre>
+         <gameplaySubgenre>Collect-a-thon</gameplaySubgenre>
+         <gameplaySubgenre>Extreme sports</gameplaySubgenre>
       </gameplayGenres>
       <narrativeGenres>
          <narrativeGenre>Adventure</narrativeGenre>
@@ -78,6 +78,9 @@
       <dimensionsPerspectives>
          <dimensionPerspective>3rd-person / third-person</dimensionPerspective>
          <dimensionPerspective>2D</dimensionPerspective>
+         <dimensionPerspective>Tracking camera</dimensionPerspective>
+         <dimensionPerspective>Side view / multiview projection</dimensionPerspective>
+         <dimensionPerspective>3D</dimensionPerspective>
       </dimensionsPerspectives>
       <locations>
          <location>Canada</location>
@@ -93,20 +96,26 @@
       </biomes>
       <builtEnvs>
          <builtEnv>Shack</builtEnv>
+         <builtEnv>Bridge</builtEnv>
       </builtEnvs>
       <transportModes>
          <transportMode>Walking</transportMode>
          <transportMode>Running</transportMode>
+         <transportMode>Swimming</transportMode>
       </transportModes>
       <items>
          <item>Fruit / fruit product</item>
          <item>Collectible</item>
+         <item>Buff / boost</item>
       </items>
       <atmospheres>
          <atmosphere>Dangerous</atmosphere>
          <atmosphere>Accessible</atmosphere>  
          <atmosphere>Beautiful</atmosphere> 
          <atmosphere>Serene</atmosphere>
+         <atmosphere>Pensive</atmosphere>
+         <atmosphere>Hopeful</atmosphere>
+         <atmosphere>Bright</atmosphere>
       </atmospheres>
       <playerCharacters>
          <playerCharacter>Adult (implicit)</playerCharacter>
@@ -115,6 +124,7 @@
          <playerCharacter>North American (explicit)</playerCharacter>
          <playerCharacter>PC can die (explicit)</playerCharacter>
          <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
+         <playerCharacter>PC has pink hair (explicit)</playerCharacter>
          <playerCharacter>Trans (implicit)</playerCharacter>
          <playerCharacter>White (explicit)</playerCharacter>
          <playerCharacterNames>Madeline</playerCharacterNames>
@@ -132,22 +142,23 @@
          <mechanic>Jumping</mechanic>
          <mechanic>Moving</mechanic>
          <mechanic>Talking / speaking</mechanic>
-         <!-- Need to add Dashing to the schema -->
+         <mechanic>Dashing</mechanic>
       </mechanics>
       <timekeepingTypes>
-         <timekeepingType>Real-time</timekeepingType>
+         <timekeepingType>Event-driven clock</timekeepingType>
          <timekeepingType>Time manipulation</timekeepingType>
       </timekeepingTypes>
       <progressionTypes>
          <progressionType>Checkpoint</progressionType>
          <progressionType>Collectible</progressionType>
          <progressionType>Cutscene / live-action cutscene</progressionType>
-         <progressionType>Death</progressionType>
          <progressionType>Embedded story</progressionType>
-         <progressionType>Level complete</progressionType>
          <progressionType>Respawning</progressionType>
          <progressionType>Vertical movement</progressionType>
          <progressionType>Horizontal movement</progressionType>
+         <progressionType>Loading screen</progressionType>
+         <progressionType>New location</progressionType>
+         <progressionType>New level</progressionType>
       </progressionTypes>
       <themes>
          <theme>2SLGBTQIA+ cultures and communities</theme>
@@ -159,6 +170,7 @@
          <theme>Gender / gender expression</theme>
          <theme>Identity / self-image</theme>
          <theme>Progress</theme>
+         <theme>Fear</theme>
       </themes>
       <assets>
          <asset>Original soundtrack</asset>
@@ -174,6 +186,9 @@
          <asset>Fonts / typography</asset>
          <asset>Items / clothes / equipment</asset>
          <asset>Sprites</asset>
+         <asset>Locomotion animation</asset>
+         <asset>Sound effects / SFX</asset>
+         <asset>Tilesets</asset>
       </assets>
       <styles>
          <style>Flat / superflat</style>
@@ -204,11 +219,11 @@
          <characterTrope></characterTrope>
       </tropes>
       <contentWarning></contentWarning>
-      <gameplayFootageNote>Badeline is the sole character who breaks free from the confinement of the speech textbox. </gameplayFootageNote>
+      <gameplayFootageNote>Celeste takes place on "Celeste Mountain," a fictional mountain inspired by a real mountain located on Vancouver Island, British Columbia.</gameplayFootageNote>
    </gameplayFootage>
    <gameplayInstruction>
       <gameStudiesTopics>
-         <gameStudiesTopic></gameStudiesTopic>
+         <gameStudiesTopic>Ludonarrative resonance</gameStudiesTopic>
       </gameStudiesTopics>
       <mediaStudiesTopics>        
          <mediaStudiesTopic></mediaStudiesTopic>
