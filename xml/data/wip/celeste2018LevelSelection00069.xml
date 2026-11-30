@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="../sch/PressRecord.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?> 
+<?xml-model href="../sch/PressRecord.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?> 
+<gameplayRecord xmlns="http://hcmc.uvic.ca/ns/PressRecord" xml:id="celeste2018LevelSelection00069" status="Complete"> <!-- use status to record the metadata record status -->
+   <platformEdition>
+      <title>Celeste</title>
+      <release type="rtInitOrOrigRelease" year="2018"/> <!-- a release can have multiple types separated by whitespace, but only one release per record -->
+      <platforms>
+         <platform>Nintendo Switch</platform>
+      </platforms>
+      <engines>
+         <engine>Custom-built engine</engine>
+         <!-- need to update the schema: the devs write, "FNA and MonoGame are ports of XNA, and we use them to build the game cross-platform (Mac/Linux/Consoles). We could cut out XNA entirely and just use FNA for PC versions, but haven’t felt the need to yet." -->
+      </engines>
+      <developers>
+         <developer>Maddy Makes Games</developer>
+         <developerLocation>Canada / British Columbia</developerLocation>
+      </developers>
+      <publishers>
+         <publisher type="pclIndie" >Maddy Makes Games</publisher>
+         <!-- it was also self-published; ask Illya how to add this alongside "indie" to publisher type" --> 
+      </publishers>
+      <platformEditionNote>Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
+   </platformEdition>
+   <gameplayFile length="00:19" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
+      <clipTitle>World Map and Level Selection</clipTitle>
+      <commentaryTypes>
+         <commentaryType>No commentary</commentaryType>
+      </commentaryTypes>
+      <chatTypes>
+         <chatType>No chat</chatType>
+      </chatTypes>
+      <gameplayAttribution>Jentery Sayers</gameplayAttribution>
+      <metadataAttribution>Jentery Sayers</metadataAttribution>
+      <filename>celeste2018LevelSelection00069.mp4</filename> <!--Video clip filename. Must match the XML file name except for the file type/extension--> 
+      <gameplayFileNote></gameplayFileNote>
+   </gameplayFile>
+   <gameplaySettings>
+      <inputDevices>
+         <inputDevice>Gamepad / joypad</inputDevice>
+      </inputDevices>
+      <connectivityTypes>
+         <connectivityType>Offline</connectivityType>
+      </connectivityTypes>
+      <numPlayers>1</numPlayers> <!-- Must be a number OR either '11-50' or '51 or more' -->
+      <gameplayModes>
+         <gameplayMode>Default</gameplayMode>
+      </gameplayModes>
+      <language>English</language>
+      <accessibilityFeatures>
+         <accessibilityFeature>Assist mode</accessibilityFeature>         
+      </accessibilityFeatures>
+      <mods></mods>
+      <gameplaySettingsNote>The game was played using a Nintendo Pro Controller.</gameplaySettingsNote>
+   </gameplaySettings>
+   <gameplayFootage>
+      <playTypes>
+         <playType>Single-player</playType>
+      </playTypes>
+      <gameplayGenres>
+         <gameplayGenre>Adventure / story-driven</gameplayGenre>
+         <gameplaySubgenre>Platformer / precision platformer</gameplaySubgenre>
+      </gameplayGenres>
+      <narrativeGenres>
+         <narrativeGenre>Adventure</narrativeGenre>
+         <narrativeSubgenre>Psychological</narrativeSubgenre>
+         <narrativeSubgenre>Coming-of-age / Bildungsroman</narrativeSubgenre>
+         <narrativeSubgenre>Young adult / teen drama</narrativeSubgenre>
+         <narrativeSubgenre>Supernatural</narrativeSubgenre>
+      </narrativeGenres>
+      <dimensionsPerspectives>
+         <dimensionPerspective>3rd-person / third-person</dimensionPerspective>
+         <dimensionPerspective>2D</dimensionPerspective>
+      </dimensionsPerspectives>
+      <locations>
+         <location>Canada</location>
+         <location>Fictional</location>
+      </locations>
+      <timePeriods>
+         <timePeriod>Contemporary</timePeriod>
+      </timePeriods>
+      <biomes>
+         <biome>Mountains</biome>
+         <biome>Tundra / snow / ice</biome>
+         <biome>Ruins</biome>
+         <biome>Urban / city</biome>
+         <biome>Sky</biome>
+      </biomes>
+      <builtEnvs>
+         <builtEnv>Castle / fortress</builtEnv>
+         <builtEnv>Shack</builtEnv>
+         <builtEnv>Hotel / inn</builtEnv>
+         
+<!-- need to add church/temple to CV for builtenv; add resort to hotel / inn? --> 
+      </builtEnvs>
+      <transportModes>
+         <transportMode>No means of transport</transportMode>
+      </transportModes>
+      <items>
+         <item> No items</item>
+      </items>
+      <atmospheres>
+         <atmosphere>Dangerous</atmosphere>
+      </atmospheres>
+      <playerCharacters>
+         <playerCharacter>Adult (implicit)</playerCharacter>
+         <playerCharacter>Canadian (explicit)</playerCharacter>
+         <playerCharacter>Female (explicit)</playerCharacter>
+         <playerCharacter>North American (explicit)</playerCharacter>
+         <playerCharacter>PC can die (explicit)</playerCharacter>
+         <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
+         <playerCharacter>Trans (implicit)</playerCharacter>
+         <playerCharacter>White (explicit)</playerCharacter>
+         <playerCharacterNames>Madeline</playerCharacterNames>
+      </playerCharacters>  
+      <nonPlayerCharacters>
+         <nonPlayerCharacter>No non-player character
+         <nonPlayerCharacterNames>No non-player character</nonPlayerCharacterNames>
+      </nonPlayerCharacters>
+      <mechanics>
+         <mechanic>No No mechanic</mechanic>
+      </mechanics>
+      <timekeepingTypes>
+         <timekeepingType>Time manipulation</timekeepingType>
+         <!-- need something for time spent in menus? --> 
+      </timekeepingTypes>
+      <progressionTypes>
+         <progressionType>Vertical movement</progressionType>
+      </progressionTypes>
+      <themes>
+         <theme>Dreams / hopes</theme> 
+         <theme>Perseverance</theme> 
+      </themes>
+      <assets>
+         <asset>Original soundtrack</asset>
+         <asset>Icons / buttons</asset>
+         <asset>Character art</asset>
+         <asset>Environment art / scenery</asset>
+         
+         <!-- add map to asserts? -->
+         
+      </assets>
+      <styles>
+         <style>Cartoon / anime</style>
+      </styles>
+      <interfaces>
+         <interface>Map / area map / world map</interface>
+         <interface>Stage / level select</interface>
+      </interfaces>
+      <experiences>
+         <experience>Awe / wonder</experience>
+         <experience>Anticipation</experience>
+      </experiences>
+      <transactions>
+         <transaction>No transaction</transaction>
+      </transactions>
+      <metagamingTypes>
+         <metagamingType>Orthogame (no observable meta)</metagamingType>
+      </metagamingTypes>
+      <tropes>
+          <gameplayTrope> </gameplayTrope>
+         <environmentTrope>Video game geography</environmentTrope>
+         <progressionTrope></progressionTrope>
+         <narrativeTrope>Journey to the sky</narrativeTrope>
+         <narrativeTrope>Nature is not nice / is not a toy</narrativeTrope>
+         <characterTrope></characterTrope>
+      </tropes>
+      <contentWarning></contentWarning>
+         <gameplayFootageNote></gameplayFootageNote>
+   </gameplayFootage>
+   <gameplayInstruction>
+      <gameStudiesTopics>
+         <gameStudiesTopic>Worldbuilding and worldviews</gameStudiesTopic>
+         <gameStudiesTopic>Motivation / clear and attainable outcomes</gameStudiesTopic>
+         <gameStudiesTopic>Canadian game studies</gameStudiesTopic>
+         <gameStudiesTopic>Environment design / interactive environments</gameStudiesTopic>
+      </gameStudiesTopics>
+      <mediaStudiesTopics>        
+         <mediaStudiesTopic>Interfaces</mediaStudiesTopic>
+      </mediaStudiesTopics>
+      <gameplayInstructionNote></gameplayInstructionNote>
+   </gameplayInstruction>
+</gameplayRecord>
