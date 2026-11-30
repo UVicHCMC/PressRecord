@@ -51,7 +51,11 @@
       </gameplayModes>
       <language>English</language>
       <accessibilityFeatures>
-         <accessibilityFeature></accessibilityFeature>         
+         <accessibilityFeature>Subtitles / captions</accessibilityFeature>    
+         <accessibilityFeature>Text highlighting</accessibilityFeature>
+         <accessibilityFeature>Visually indicated interactive object</accessibilityFeature>
+         <accessibilityFeature>Visually indicated movement</accessibilityFeature>
+         <accessibilityFeature>Visually indicated speech</accessibilityFeature>
       </accessibilityFeatures>
       <mods></mods>
       <gameplaySettingsNote>The game was played using a Nintendo Pro Controller.</gameplaySettingsNote>
@@ -59,12 +63,12 @@
    <gameplayFootage>
       <playTypes>
          <playType>Single-player</playType>
-         <playType>Player versus environment (PvE)</playType>
       </playTypes>
       <gameplayGenres>
          <gameplayGenre>Adventure / story-driven</gameplayGenre>
          <gameplaySubgenre>Platformer / precision platformer</gameplaySubgenre>
-         <gameplaySubgenre>Mechanical puzzle</gameplaySubgenre>
+         <gameplaySubgenre>Extreme sports</gameplaySubgenre>
+         <gameplaySubgenre>Collect-a-thon</gameplaySubgenre>
       </gameplayGenres>
       <narrativeGenres>
          <narrativeGenre>Adventure</narrativeGenre>
@@ -76,6 +80,9 @@
       <dimensionsPerspectives>
          <dimensionPerspective>3rd-person / third-person</dimensionPerspective>
          <dimensionPerspective>2D</dimensionPerspective>
+         <dimensionPerspective>Tracking camera</dimensionPerspective>
+         <dimensionPerspective>Side view / multiview projection</dimensionPerspective>
+         <dimensionPerspective>Breaks the fourth wall</dimensionPerspective>
       </dimensionsPerspectives>
       <locations>
          <location>Canada</location>
@@ -91,6 +98,7 @@
       </biomes>
       <builtEnvs>
          <builtEnv>Castle / fortress</builtEnv>
+         <builtEnv>Dungeon</builtEnv>
       </builtEnvs>
       <transportModes>
          <transportMode>Walking</transportMode>
@@ -107,6 +115,9 @@
          <atmosphere>Snarky</atmosphere>
          <atmosphere>Ominous</atmosphere>  
          <atmosphere>Haunting</atmosphere>
+         <atmosphere>Hostile</atmosphere>
+         <atmosphere>Threatening</atmosphere>
+         <atmosphere>Lonely</atmosphere>
       </atmospheres>
       <playerCharacters>
          <playerCharacter>Adult (implicit)</playerCharacter>
@@ -115,14 +126,19 @@
          <playerCharacter>North American (explicit)</playerCharacter>
          <playerCharacter>PC can die (explicit)</playerCharacter>
          <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
+         <playerCharacter>PC has blue hair (explicit)</playerCharacter>
          <playerCharacter>Trans (implicit)</playerCharacter>
          <playerCharacter>White (explicit)</playerCharacter>
          <playerCharacterNames>Madeline</playerCharacterNames>
       </playerCharacters>  
       <nonPlayerCharacters>
          <nonPlayerCharacter>Enemy / hostile (explicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>Adult (implicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>Female (explicit)</nonPlayerCharacter>
          <nonPlayerCharacter>NPC cannot die (explicit)</nonPlayerCharacter>
          <nonPlayerCharacter>NPC has purple hair (explicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>Trans (implicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>White (implicit)</nonPlayerCharacter>
          <nonPlayerCharacterNames>Badaline</nonPlayerCharacterNames>
          <nonPlayerCharacterNames>Part of You</nonPlayerCharacterNames>
          <nonPlayerCharacterNames>Part of Me</nonPlayerCharacterNames>
@@ -136,29 +152,34 @@
       </mechanics>
       <timekeepingTypes>
          <timekeepingType>Real-time</timekeepingType>
+         <timekeepingType>Event-driven clock</timekeepingType>
       </timekeepingTypes>
       <progressionTypes>
          <progressionType>Checkpoint</progressionType>
          <progressionType>Collectible</progressionType>
          <progressionType>Cutscene / live-action cutscene</progressionType>
-         <progressionType>Death</progressionType>
          <progressionType>Embedded story</progressionType>
-         <progressionType>Level complete</progressionType>
          <progressionType>Respawning</progressionType>
          <progressionType>Vertical movement</progressionType>
          <progressionType>Horizontal movement</progressionType>
+         <progressionType>Loading screen</progressionType>
+         <progressionType>New location</progressionType>
+         <progressionType>New level</progressionType>
       </progressionTypes>
       <themes>
          <theme>2SLGBTQIA+ cultures and communities</theme>
          <theme>Trans cultures and communities</theme> 
          <theme>Alter-ego</theme> 
-         <theme>Dreams / hopes</theme> 
-         <theme>Perseverance</theme> 
+         <theme>Dreams / hopes</theme>
+         <theme>Perseverance</theme>
          <theme>Personal growth / maturity</theme> 
          <theme>Health / healing / medicine</theme>
          <theme>Gender / gender expression</theme>
          <theme>Identity / self-image</theme>
+         <theme>Sanity / madness</theme>
+         <theme>Fear</theme>
          <!-- transphobia too? -->
+         <!-- change "cultures and communities" to experiences -->
       </themes>
       <assets>
          <asset>Original soundtrack</asset>
@@ -208,7 +229,7 @@
    </gameplayFootage>
    <gameplayInstruction>
       <gameStudiesTopics>
-         <gameStudiesTopic></gameStudiesTopic>
+         <gameStudiesTopic>Ludonarrative resonance</gameStudiesTopic>
       </gameStudiesTopics>
       <mediaStudiesTopics>        
          <mediaStudiesTopic></mediaStudiesTopic>
