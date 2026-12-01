@@ -1641,9 +1641,9 @@
                      <valItem ident="Flight sim"/>
                      <valItem ident="Friendslop"/>
                      <valItem ident="Fumblecore"/>
+                     <valItem ident="Gacha"/>
                      <valItem ident="Gambling / gambling elements"/>
                      <valItem ident="Game show"/>
-                     <valItem ident="Gacha"/>
                      <valItem ident="God game"/>
                      <valItem ident="Golf"/>
                      <valItem ident="Government sim"/>
@@ -2352,6 +2352,8 @@
                      <valItem ident="Demon hunter (implicit)"/>
                      <valItem ident="Disabled (explicit)"/>
                      <valItem ident="Disabled (implicit)"/>
+                     <valItem ident="Doppelgänger / shadow doppelgänger (explicit)"/>
+                     <valItem ident="Doppelgänger / shadow doppelgänger (implicit)"/>
                      <valItem ident="Dragon (explicit)"/>
                      <valItem ident="Dragon (implicit)"/>
                      <valItem ident="Druid (explicit)"/>
@@ -3076,18 +3078,21 @@
             <elementSpec ident="timekeepingType" module="PressRecord">
                <gloss>Timekeeping</gloss>
                <desc>How the platform edition handles the passage of time in the gameplay footage; approaches to timekeeping inevitably influence narrative pacing as well as the timing and rhythm of both players and games</desc>
-               <desc>Controlled vocabulary adapted from Poff and Atari 2025.</desc>
+               <desc>Controlled vocabulary</desc>
                <content>
                   <valList type="closed">
-                     <valItem idenr="Diegetic time manipulation"/>
-                     <valItem ident="Event-driven clock"/>
+                     <valItem ident="Event-driven / time according to character progress"/>
                      <valItem ident="In-universe clock"/>
-                     <valItem ident="Matches"/>
-                     <valItem idenr="Non-diegetic time manipulation"/>
-                     <valItem ident="Real-time"/>
-                     <valItem ident="Rounds"/>
-                     <valItem ident="Runs"/>
-                     <valItem ident="System clock / persistent"/>
+                     <valItem ident="File timer / hours and minutes played"/>
+                     <valItem ident="Level or chapter timer"/>
+                     <valItem ident="Matches / timed matches"/>
+                     <valItem idenr="Non-diegetic time / time spent in menus"/>
+                     <valItem ident="Real-time / time passes continously"/>
+                     <valItem ident="Real-world clock"/>
+                     <valItem ident="Rounds / timed rounds"/>
+                     <valItem ident="Runs / timed runs"/>
+                     <valItem ident="System clock / persistent time"/>         
+                     <valItem ident="Time manipulation mechanics / time as resource"/>
                      <valItem ident="Turn-based"/>
                   </valList>
                </content>
@@ -3252,6 +3257,7 @@
                      <valItem ident="Curse"/>
                      <valItem ident="Decolonization"/>
                      <valItem ident="Democracy"/>
+                     <valItem ident="Depression / anxiety"/>
                      <valItem ident="Destruction"/>
                      <valItem ident="Diaspora / migration / displacement"/>
                      <valItem ident="Diplomacy"/>
@@ -3289,7 +3295,7 @@
                      <valItem ident="Happiness / joy"/>
                      <valItem ident="Harassment"/>
                      <valItem ident="Hate / hate crime"/>
-                     <valItem ident="Health / healing / medicine"/>
+                     <valItem ident="Healing / medicine"/>
                      <valItem ident="Help from others"/>
                      <valItem ident="Heroism"/>
                      <valItem ident="Heteronormativity"/>
@@ -3330,6 +3336,7 @@
                      <valItem ident="Masking"/>
                      <valItem ident="Matriarchy"/>
                      <valItem ident="Memory / amnesia"/>
+                     <valItem ident="Mental health"/>
                      <valItem ident="Mercy / ruthlessness"/>
                      <valItem ident="Miscommunication"/>
                      <valItem ident="Misogynoir (internalized, interpersonal, institutional)"/>

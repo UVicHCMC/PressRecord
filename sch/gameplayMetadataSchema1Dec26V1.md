@@ -1,8 +1,8 @@
-This is a [Press Record](https://uvicpraxis.github.io/pressrecord.html) project file. Jentery Sayers created it on 19 May 2026 and last updated it on 22 September 2026.
+This is a [Press Record](https://uvicpraxis.github.io/pressrecord.html) project file. Jentery Sayers created it on 19 May 2026 and last updated it on 1 December 2026.
 
-# Gameplay Metadata Schema (Version 1.0)
+# Gameplay Metadata Schema (Version 1.1)
 
-Jentery Sayers developed this metadata schema with copy-editing by Amy Anderson and feedback from Amy Anderson, Callum Carroll-Ireton, Abigail Fry, Martin Holmes, Reg Kachanoski, Maya Wei Yan Linsley, Emma Newton, Greg Newton, Illya Nokhrin, April Rogers, Héctor López Segarra, Marie Silhova, Charlie Susheski, and Christina Woods at the University of Victoria's [Praxis Studio for Comparative Media Studies](https://uvicpraxis.github.io/) and [Humanities Computing and Media Centre](https://www.uvic.ca/humanities/hcmc/index.php) (HCMC). 
+Jentery Sayers developed this metadata schema with copy-editing by Amy Anderson and feedback from Amy Anderson, Callum Carroll-Ireton, Abigail Fry, Martin Holmes, Reg Kachanoski, Maya Wei Yan Linsley, Emma Newton, Greg Newton, Illya Nokhrin, Maya Roddick, April Rogers, Héctor López Segarra, Marie Silhova, Charlie Susheski, Izzy Tobias, and Christina Woods at the University of Victoria's [Praxis Studio for Comparative Media Studies](https://uvicpraxis.github.io/) and [Humanities Computing and Media Centre](https://www.uvic.ca/humanities/hcmc/index.php) (HCMC). 
 
 The schema describes video files in the [Press Record Gameplay Footage Collection](https://uvicpraxis.github.io/pressrecord.html) (GPFC). It is an evergreen document. Its elements, definitions, and controlled vocabularies are not intended to be exhaustive, and we will update and correct them as we learn from the collection and description process. 
 
@@ -10,12 +10,9 @@ The schema describes video files in the [Press Record Gameplay Footage Collectio
 
 License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-Roadmap (as of 22 September 2026): 
-* Integrate HCMC feedback. 
-* Update the controlled vocabularies for elements 6N ("Player Character") and 6O ("Non-Player Character") with implicit and explicit tags. 
+Roadmap (as of 1 December 2026): 
 * Consult with researchers involved in projects resembling the Gameplay Schema and Footage Collection (see "Sources" below). 
 * Test the Gameplay Schema on 75-100 gameplay files in the Gameplay Footage Collection.
-* Update the controlled vocabularies after/during testing. 
 * Release the Gameplay Footage Collection to UVic Media Studies for teaching and research purposes. 
 * Conduct research to inform the "Character Trope" element (part of the "Gameplay Footage" entity) and integrate it with the Gameplay Schema. Revise other elements, such as "Player Character" and "Non-Player Character," where necessary. 
 * Test and further apply the Gameplay Schema on 150-300 more files in the Gameplay Footage Collection. 
@@ -24,7 +21,11 @@ Roadmap (as of 22 September 2026):
 
 ## Download this Metadata Schema 
 
-Download the [Gameplay Metadata Schema in PDF](gameplayMetadataSchema22Sept26V1.pdf) (98 pages). 
+Download the [Gameplay Metadata Schema in PDF](gameplayMetadataSchema1Dec26V1.pdf) (101 pages).
+
+## Cite this Document 
+
+Sayers, J., et al. (2026). Gameplay Metadata Schema: Version 1.1. The Praxis Studio for Comparative Media Studies and the Humanities Computing and Media Centre at the University of Victoria. https://uvicpraxis.github.io/metadata.html 
 
 ## Table of Contents
 
@@ -582,6 +583,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Flash (Adobe)</li>
 <li>Flixel</li>
 <li>ForgeLight</li>
+<li>FNA</li>
 <li>Fox Engine</li>
 <li>Freescape</li>
 <li>Freespace 2</li>
@@ -1146,6 +1148,7 @@ Definition: The equipment used to play the platform edition while the video was 
 <li>Exercise accessory</li>
 <li>Fishing rod</li>
 <li>Gamepad / joypad</li>
+<li>Handheld console</li>
 <li>Joystick</li>
 <li>Keyboard</li>
 <li>Light gun</li>
@@ -1167,7 +1170,7 @@ Definition: The equipment used to play the platform edition while the video was 
 
 Definition: Whether and how the platform edition was online or networked while the video was recorded (Lee et al., "VGMS 4.2," 2024)
 
-Select "Offline" if there were no online or networked components. 
+Select "Offline" if there were not any online or networked components. 
 
 <details>
 <summary><i>controlled vocabulary</i></summary>
@@ -1288,6 +1291,7 @@ Select "No accessibility features" if none appears in the gameplay footage.
 <li>In-game help / guidance / tips</li>
 <li>Infinite items</li>
 <li>Interactive tutorial</li>
+<li>Invincibility</li>
 <li>Manual save</li>
 <li>No accessibility features</li>
 <li>No blood or gore</li>
@@ -1316,7 +1320,7 @@ Select "No accessibility features" if none appears in the gameplay footage.
 <li>Symbol-based chat</li>
 <li>Tank controls</li>
 <li>Text chat</li>
-<li>Text highlighing</li>
+<li>Text highlighting</li>
 <li>Thalassophobia mode</li>
 <li>Visually indicated interactive object</li>
 <li>Visually indicated movement</li>
@@ -1366,24 +1370,26 @@ Definition: Denotes the recorded video material of a particular instantiation (a
 * [Items](#6l-items-r) [R+][+] (controlled vocabulary)
 * [Atmosphere](#6m-atmosphere-r) [R][+] (controlled vocabulary) 
 * [Player Character](#6n-player-character-r) [R][+] (controlled vocabulary) 
-* [Non-Player Character](#6o-non-player-character-r) [R][+] (controlled vocabulary) 
-* [Mechanics](#6p-mechanics-r) [R][+] (controlled vocabulary) 
-* [Timekeeping](#6q-timekeeping-r) [R][+] (controlled vocabulary) 
-* [Progression](#6r-progression-r) [R][+] (controlled vocabulary) 
-* [Theme](#6s-theme-r) [R][+] (controlled vocabulary)
-* [Assets](#6t-assets-r) [R][+] (controlled vocabulary)
-* [Style](#6u-style-r) [R][+] (controlled vocabulary)
-* [Interface](#6v-interface-r) [R][+] (controlled vocabulary)
-* [Experience](#6w-experience-r) [R][+] (controlled vocabulary)
-* [Transaction](#6x-transaction-r) [R][+] (controlled vocabulary) 
-* [Metagaming](#6y-metagaming-r) [R][+] (controlled vocabulary)
-* [Gameplay Trope](#6z-gameplay-trope-) [+] (controlled vocabulary)
-* [Environment Trope](#6aa-environment-trope-) [+] (controlled vocabulary)
-* [Progression Trope](#6bb-progression-trope-) [+] (controlled vocabulary)
-* [Narrative Trope](#6cc-narrative-trope-) [+] (controlled vocabulary)
-* [Character Trope](#6dd-character-trope) (text input field)
-* [Content Warning](#6ee-content-warning-r) [R] (text input field)
-* [Gameplay Footage Note](#6ff-gameplay-footage-note) (text input field)
+* [Player Character Names](#6o-player-character-names-r) [R][+] (text input field)
+* [Non-Player Character](#6p-non-player-character-r) [R][+] (controlled vocabulary) 
+* [Non-Player Character Names](#6q-non-player-character-names-r) [R][+] (text input field)
+* [Mechanics](#6r-mechanics-r) [R][+] (controlled vocabulary) 
+* [Timekeeping](#6s-timekeeping-r) [R][+] (controlled vocabulary) 
+* [Progression](#6t-progression-r) [R][+] (controlled vocabulary) 
+* [Theme](#6u-theme-r) [R][+] (controlled vocabulary)
+* [Assets](#6v-assets-r) [R][+] (controlled vocabulary)
+* [Style](#6w-style-r) [R][+] (controlled vocabulary)
+* [Interface](#6x-interface-r) [R][+] (controlled vocabulary)
+* [Experience](#6y-experience-r) [R][+] (controlled vocabulary)
+* [Transaction](#6z-transaction-r) [R][+] (controlled vocabulary) 
+* [Metagaming](#6aa-metagaming-r) [R][+] (controlled vocabulary)
+* [Gameplay Trope](#6bb-gameplay-trope-) [+] (controlled vocabulary)
+* [Environment Trope](#6cc-environment-trope-) [+] (controlled vocabulary)
+* [Progression Trope](#6dd-progression-trope-) [+] (controlled vocabulary)
+* [Narrative Trope](#6ee-narrative-trope-) [+] (controlled vocabulary)
+* [Character Trope](#6ff-character-trope) (text input field)
+* [Content Warning](#6gg-content-warning-r) [R] (text input field)
+* [Gameplay Footage Note](#6hh-gameplay-footage-note) (text input field)
 
 ### 6A. Type of Play [R][+]
 
@@ -1498,9 +1504,9 @@ Definition: Patterns of interactivity appearing in the gameplay footage "based o
 <li>Flight sim</li>
 <li>Friendslop</li>
 <li>Fumblecore</li>
+<li>Gacha</li>
 <li>Gambling / gambling elements</li>
 <li>Game show</li>
-<li>Gashapon</li>
 <li>Genetics</li>
 <li>God game</li>
 <li>Golf</li>
@@ -2011,6 +2017,29 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <details>
 <summary><i>controlled vocabulary</i> (adapted, with changes and additions, from Lee et al., "Controlled Vocabulary for Setting," 2024)</summary>
 <ul>
+<li>1800s</li>
+<li>1810s</li>
+<li>1820s</li>
+<li>1830s</li>
+<li>1840s</li>
+<li>1850s</li>
+<li>1860s</li>
+<li>1870s</li>
+<li>1880s</li>
+<li>1890s</li>
+<li>1900s</li>
+<li>1910s</li>
+<li>1920s</li>
+<li>1930s</li>
+<li>1940s</li>
+<li>1950s</li>
+<li>1960s</li>
+<li>1970s</li>
+<li>1980s</li>
+<li>1990s</li>
+<li>2000s</li>
+<li>2010s</li>
+<li>2020s</li>
 <li>Axial Age</li>
 <li>Bronze Age</li>
 <li>Classical antiquity</li>
@@ -2141,8 +2170,9 @@ Select "No means of transport" if the footage contains no means of conveyance or
 <details>
 <summary><i>controlled vocabulary</i> (adapted, with changes and additions, from Poff and Atari 2025 and Lee et al., "Controlled Vocabulary for Setting," 2024)</summary>
 <ul>
+<li>Air</li>
 <li>Airplane</li>
-<li>Airship</li>
+<li>Airship / blimp</li>
 <li>All-terrain vehicle</li>
 <li>Bicycle / bike</li>
 <li>Boat / sailboat / steamboat / yacht</li>
@@ -2164,12 +2194,13 @@ Select "No means of transport" if the footage contains no means of conveyance or
 <li>Fictional species</li>
 <li>Fictional technology</li>
 <li>Fictional vehicle</li>
-<li>Gliding</li>
+<li>Glider</li>
 <li>Helicopter</li>
 <li>Hot air balloon</li>
 <li>Hoverboard</li>
 <li>Hovercraft</li>
 <li>Kart / go kart</li>
+<li>Land</li>
 <li>Llama</li>
 <li>Mecha / giant robot</li>
 <li>Minecart</li>
@@ -2177,7 +2208,6 @@ Select "No means of transport" if the footage contains no means of conveyance or
 <li>No means of transport</li>
 <li>Pipe / warp pipe</li>
 <li>Portal / fast travel / teleportation</li>
-<li>Running</li>
 <li>Skateboard</li>
 <li>Skates</li>
 <li>Skis</li>
@@ -2186,7 +2216,6 @@ Select "No means of transport" if the footage contains no means of conveyance or
 <li>Snowmobile</li>
 <li>Spacecraft / spaceship</li>
 <li>Submarine</li>
-<li>Swimming</li>
 <li>Tank</li>
 <li>Taxi</li>
 <li>Time machine</li>
@@ -2196,7 +2225,7 @@ Select "No means of transport" if the footage contains no means of conveyance or
 <li>Truck</li>
 <li>Tube</li>
 <li>Unicorn</li>
-<li>Walking</li>
+<li>Water</li>
 <li>Wheelchair</li>
 <li>Wings / flight</li>
 <li>Zipline</li>
@@ -2261,6 +2290,7 @@ Select "No items" if the footage contains no items.
 <li>Tool / technology</li>
 <li>Underwear</li>
 <li>Vegetable / herb / plant / plant product</li>
+<li>Voucher / coupon</li>
 <li>Water</li>
 <li>Weapon</li>
 <li>Wood</li>
@@ -2283,6 +2313,7 @@ The controlled vocabulary for this element avoids duplicating options included i
 <li>Bold</li>
 <li>Bright</li>
 <li>Brittle</li>
+<li>Busy</li>
 <li>Captivating</li>
 <li>Cozy</li>
 <li>Creative</li>
@@ -2329,7 +2360,7 @@ This element will typically be repeated.
 
 Select "No player character" if no player character appears in the footage. 
 
-When pertinent, tag the option with "implicit" when characters are implicitly coded and "explicit" when they are explicitly coded. As Adrienne Shaw et al. (2025) note, these selections are a fraught process, and thus we will corect and update this controlled vocabulary as the Gameplay Footage Collection unfolds. 
+Tag the option with "implicit" when characters are implicitly coded and "explicit" when they are explicitly coded. As Adrienne Shaw et al. (2025) note, these selections are a fraught process, and thus we will corect and update this controlled vocabulary as the Gameplay Footage Collection unfolds. 
 
 Use the "Gameplay Footage Note" to further describe the player character(s). 
 
@@ -2343,12 +2374,16 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Agender</li>
 <li>Amnesiac</li>
 <li>Aromantic</li>
+<li>Artificer</li>
+<li>Artist</li>
 <li>Asexual</li>
 <li>Asian</li>
 <li>Assimilator</li>
 <li>Australian / from Oceania</li>
 <li>Autistic</li>
 <li>Avatar</li>
+<li>Barbarian</li>
+<li>Bard</li>
 <li>Bisexual</li>
 <li>Black</li>
 <li>Blank slate / cipher</li>
@@ -2356,7 +2391,9 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Brawler</li>
 <li>Builder</li>
 <li>Canadian</li>
+<li>Chef / cook</li>
 <li>Child</li>
+<li>Cleric</li>
 <li>Collector</li>
 <li>Colonizer / settler</li>
 <li>Customizable age</li>
@@ -2369,13 +2406,18 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Customizable species</li>
 <li>Deaf</li>
 <li>Demisexual</li>
+<li>Demon</li>
+<li>Demon hunter</li>
 <li>Disabled</li>
+<li>Doppelgänger / shadow doppelgänger</li>
 <li>Dragon</li>
+<li>Druid</li>
 <li>Elder</li>
 <li>Entitled</li>
 <li>European</li>
 <li>Female</li>
 <li>Fictional species</li>
+<li>Fighter / warrior</li>
 <li>Fundamentalist</li>
 <li>Gay</li>
 <li>Gender non-conforming</li>
@@ -2395,11 +2437,14 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Knight</li>
 <li>Lesbian</li>
 <li>Librarian / archivist</li>
-<li>Magic user</li>
+<li>Mage / magic user</li>
 <li>Male</li>
 <li>Matriarch</li>
+<li>Messenger</li>
 <li>Migrant</li>
+<li>Monk</li>
 <li>Monster</li>
+<li>Musician</li>
 <li>Neurodivergent</li>
 <li>No player character</li>
 <li>Non-binary</li>
@@ -2411,6 +2456,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Outlaw</li>
 <li>Overlord / conqueror</li>
 <li>Overpowered</li>
+<li>Paladin</li>
 <li>Pansexual</li>
 <li>Parent / guardian</li>
 <li>Party member</li>
@@ -2430,6 +2476,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Pirate</li>
 <li>Poor</li>
 <li>Pregnant</li>
+<li>Priest</li>
 <li>Queer</li>
 <li>Racialized</li>
 <li>Ranger</li>
@@ -2438,30 +2485,49 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Robot / android / automaton</li>
 <li>Rogue / assassin</li>
 <li>Royalty</li>
+<li>Scholar / academic</li>
+<li>Shaman</li>
 <li>Shapeshifter</li>
 <li>Shopkeeper</li>
+<li>Sorcerer</li>
 <li>South American</li>
 <li>Spy / spymaster</li>
 <li>Stranger / visitor</li>
 <li>Strong</li>
 <li>Student</li>
 <li>Tank</li>
+<li>Teacher / tutor</li>
 <li>Teenager</li>
 <li>Trans</li>
+<li>Treasure hunter</li>
 <li>Twin</li>
 <li>Two-spirit</li>
 <li>Undead</li>
+<li>Vampire</li>
 <li>Villager</li>
 <li>Villain</li>
 <li>Visually-impaired</li>
 <li>War veteran / commander</li>
+<li>Warden / custodian</li>
+<li>Warlock</li>
 <li>Weak</li>
 <li>Wealthy</li>
 <li>White</li>
+<li>Wizard</li>
 </ul>
 </details>
 
-### 6O. Non-Player Character [R][+]
+### 6O. Player Character Names [R][+]
+
+Definition: The name(s) of player characters in the gameplay footage
+
+Enter “No player characters” if no PCs appear in the footage. Enter “Nameless player character(s)” if the PCs do not have names or their names are unknown. 
+
+Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advertisements, the developer’s official website, and/or the platform edition’s official website to determine and substantiate the names of player characters if their names don’t appear in the footage or aren't used in it.
+
+*text input field*
+
+### 6P. Non-Player Character [R][+]
 
 Definition: A character in the gameplay footage whose actions are not controlled by the player 
 
@@ -2469,7 +2535,7 @@ This element will typically be repeated.
 
 Select "No non-player character" if a non-player character does not appear in the footage. 
 
-When pertinent, tag the option with "implicit" when characters are implicitly coded and "explicit" when they are explicitly coded. As Adrienne Shaw et al. (2025) note, these selections are a fraught process, and thus we will correct and update this controlled vocabulary as the Gameplay Footage Collection unfolds. 
+Tag the option with "implicit" when characters are implicitly coded and "explicit" when they are explicitly coded. As Adrienne Shaw et al. (2025) note, these selections are a fraught process, and thus we will correct and update this controlled vocabulary as the Gameplay Footage Collection unfolds. 
 
 Use the "Gameplay Footage Note" to further describe the non-player character(s). 
 
@@ -2483,11 +2549,15 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Agender</li>
 <li>Amnesiac</li>
 <li>Aromantic</li>
+<li>Artificer</li>
+<li>Artist</li>
 <li>Asexual</li>
 <li>Asian</li>
 <li>Assimilator</li>
 <li>Australian / from Oceania</li>
 <li>Autistic</li>
+<li>Barbarian</li>
+<li>Bard</li>
 <li>Bisexual</li>
 <li>Black</li>
 <li>Blacksmith</li>
@@ -2496,15 +2566,22 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Brawler</li>
 <li>Builder</li>
 <li>Canadian</li>
+<li>Chef / cook</li>
 <li>Child</li>
+<li>Cleric</li>
 <li>Collector</li>
 <li>Colonizer / settler</li>
 <li>Companion / buddy</li>
+<li>Crowd</li>
 <li>Customizable</li>
 <li>Deaf</li>
 <li>Demisexual</li>
+<li>Demon</li>
+<li>Demon hunter</li>
 <li>Disabled</li>
+<li>Doppelgänger / shadow doppelgänger</li>
 <li>Dragon</li>
+<li>Druid</li>
 <li>Elder</li>
 <li>Enemy / hostile</li>
 <li>Entitled</li>
@@ -2512,6 +2589,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Familiar</li>
 <li>Female</li>
 <li>Fictional species</li>
+<li>Fighter / warrior</li>
 <li>Friendly / not hostile</li>
 <li>Fundamentalist</li>
 <li>Gay</li>
@@ -2534,17 +2612,20 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Knight</li>
 <li>Lesbian</li>
 <li>Librarian / archivist</li>
-<li>Magic user</li>
+<li>Mage / magic user</li>
 <li>Male</li>
 <li>Matriarch</li>
+<li>Messenger</li>
 <li>Migrant</li>
+<li>Monk</li>
 <li>Monster</li>
+<li>Musician</li>
 <li>Neurodivergent</li>
 <li>No non-player character</li>
-<li>Non-binary PC</li>
+<li>Non-binary</li>
 <li>Non-corporeal</li>
-<li>Nonhuman PC</li>
-<li>North American PC</li>
+<li>Nonhuman</li>
+<li>North American</li>
 <li>NPC can die</li>
 <li>NPC cannot die</li>
 <li>NPC has black or brown hair</li> 
@@ -2560,6 +2641,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Outlaw</li>
 <li>Overlord / conqueror</li>
 <li>Overpowered</li>
+<li>Paladin</li>
 <li>Pansexual</li>
 <li>Parent / guardian</li>
 <li>Party member</li>
@@ -2577,6 +2659,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Pirate</li>
 <li>Poor</li>
 <li>Pregnant</li>
+<li>Priest</li>
 <li>Protagonist</li>
 <li>Queer</li>
 <li>Racialized</li>
@@ -2586,30 +2669,48 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Robot / android / automaton</li>
 <li>Rogue / assassin</li>
 <li>Royalty</li>
+<li>Scholar / academic</li>
 <li>Shapeshifter</li>
-<li>Shopkeeper</li>
+<li>Shopkeeper / innkeeper</li>
+<li>Sorcerer</li>
 <li>South American</li>
 <li>Spy / spymaster</li>
 <li>Stranger / visitor</li>
 <li>Strong</li>
 <li>Student</li>
 <li>Tank</li>
+<li>Teacher / tutor</li>
 <li>Teenager</li>
 <li>Trans</li>
+<li>Treasure hunter</li>
 <li>Twin</li>
 <li>Two-spirit</li>
 <li>Undead</li>
+<li>Vampire</li>
 <li>Villain</li>
 <li>Visually-impaired</li>
 <li>War veteran / commander</li>
+<li>Warden / custodian</li>
+<li>Warlock</li>
 <li>Weak</li>
 <li>Wealthy</li>
 <li>White</li>
+<li>Wizard</li>
 <li>Zombie</li>
 </ul>
 </details>
 
-### 6P. Mechanics [R][+]
+### 6Q. Non-Player Character Names [R][+]
+
+Definition: The name(s) of non-player characters in the gameplay footage
+
+Enter “No non-player characters” if no NPCs appear in the footage. Enter “Nameless non-player character(s)” if the NPCs do not have names or their names are unknown. 
+
+Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advertisements, the developer’s official website, and/or the platform edition’s official website to determine and substantiate the names of non-player characters if their names don’t appear in the footage or aren’t used in it.
+
+*text input field*
+
+### 6R. Mechanics [R][+]
 
 Definition: A method or "verb" players use to interact with the state of the platform edition as it appears in the gameplay footage (Sicart 2015; Lee et al., "VGMS 4.2," 2024)
 
@@ -2642,6 +2743,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Caretaking</li>
 <li>Carrying</li>
 <li>Chaining</li>
+<li>Chasing</li>
 <li>Choosing</li>
 <li>Cleaning / washing</li>
 <li>Clicking</li>
@@ -2654,6 +2756,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Crafting</li>
 <li>Crawling / dungeon crawling</li>
 <li>Dancing</li>
+<li>Dashing</li>
 <li>Dating</li>
 <li>Dealing</li>
 <li>Deckbuilding</li>
@@ -2681,19 +2784,23 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Fetching</li>
 <li>Fighting / kicking / punching</li>
 <li>Fishing</li>
+<li>Floating</li>
 <li>Flying</li>
 <li>Foraging / gathering</li>
 <li>Gardening</li>
 <li>Grabbing</li>
 <li>Hacking</li>
 <li>Healing</li>
+<li>Herding</li>
 <li>Hiding</li>
 <li>Hitting</li>
 <li>Hunting</li>
 <li>Inputting text</li>
 <li>Investigating</li>
 <li>Jumping</li>
+<li>Listening</li>
 <li>Locking</li>
+<li>Looking / staring</li>
 <li>Looting</li>
 <li>Managing</li>
 <li>Matching</li>
@@ -2716,6 +2823,7 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 <li>Pushing</li>
 <li>Racing</li>
 <li>Raising creatures</li>
+<li>Reading / skimming</li>
 <li>Releasing</li>
 <li>Researching</li>
 <li>Rewinding</li>
@@ -2759,29 +2867,30 @@ Use existing scholarship, MobyGames, Wikipedia, Steam, fansites, official advert
 </ul>
 </details>
 
-### 6Q. Timekeeping [R][+]
+### 6S. Timekeeping [R][+]
 
 Definition: How the platform edition handles the passage of time in the gameplay footage; approaches to timekeeping inevitably influence narrative pacing as well as the timing and rhythm of both players and games 
 
-Two terms for this element ("meditative / zen" and "persistent") are defined here to avoid confusion. 
-
-Select "meditative / zen" if the game "tr[ies] to calm or relax players. These types of games often have no goals and players can't do anything wrong inside the game" (Poff and Atari 2025). 
-
-Select "persistent" if the game's "mechanics continue even when the player is not playing the game. Either the game state is simulated on a remote server or the changes over time are calculated when the player returns to playing" (ibid). 
-
-Don't select "meditative / zen" or "persistent" if they do not apply to the gameplay footage. 
-
 <details>
-<summary><i>controlled vocabulary</i> (adapted from Poff and Atari 2025)</summary>
+<summary><i>controlled vocabulary</i></summary>
 <ul>
-<li>Meditative / zen</li>
-<li>Persistent</li>
-<li>Real-time</li>
+<li>Event-driven / time according to character progress</li>
+<li>In-universe clock</li>
+<li>File timer / hours and minutes played</li>
+<li>Level or chapter timer</li>
+<li>Matches / timed matches</li>
+<li>Non-diegetic time / time spent in menus</li>
+<li>Real-time / time passes continuously</li>
+<li>Real-world clock</li>
+<li>Rounds / timed rounds</li>
+<li>Runs / timed rounds</li>
+<li>System clock / persistent time</li>
+<li>Time manipulation mechanics / time as resource</li>
 <li>Turn-based</li>
 </ul>
 </details>
 
-### 6R. Progression [R][+]
+### 6T. Progression [R][+]
 
 Description: How, as demonstrated by the footage, the platform edition allows players to advance, acknowledges their attempts to advance, or affords them with a sense of progress, achievement, or productivity (Lee et al., "VGMS 4.2," 2024)
 
@@ -2878,7 +2987,7 @@ Forms or systems include horizontal progression (unlocking options), vertical pr
 </ul>
 </details>
 
-### 6S. Theme [R][+]
+### 6U. Theme [R][+]
 
 Definition: "A common thread, motif, subject, or idea that recurs in" the gameplay footage (Getty 2004; Lee et al., "VGMS 4.2," 2024)
 
@@ -2947,6 +3056,7 @@ Use the "Gameplay Footage Note" to further describe the theme(s).
 <li>Curse</li>
 <li>Decolonization</li>
 <li>Democracy</li>
+<li>Depression / anxiety</li>
 <li>Destruction</li>
 <li>Diaspora / migration / displacement</li>
 <li>Diplomacy</li>
@@ -2984,7 +3094,7 @@ Use the "Gameplay Footage Note" to further describe the theme(s).
 <li>Happiness / joy</li>
 <li>Harassment</li>
 <li>Hate / hate crime</li>
-<li>Health / healing / medicine</li>
+<li>Healing / medicine</li>
 <li>Help from others</li>
 <li>Heroism</li>
 <li>Heteronormativity</li>
@@ -3024,6 +3134,7 @@ Use the "Gameplay Footage Note" to further describe the theme(s).
 <li>Marginalization / discrimination</li>
 <li>Masking</li>
 <li>Matriarchy</li>
+<li>Mental health</li>
 <li>Memory / amnesia</li>
 <li>Mercy / ruthlessness</li>
 <li>Miscommunication</li>
@@ -3118,7 +3229,7 @@ Use the "Gameplay Footage Note" to further describe the theme(s).
 </ul>
 </details>
 
-### 6T. Assets [R][+]
+### 6V. Assets [R][+]
 
 Definition: Audio, visual, and functional elements, including individual pieces of content, appearing in the gameplay footage
 
@@ -3154,6 +3265,7 @@ This element will typically be repeated.
 <li>Level art</li>
 <li>Licensed music</li>
 <li>Locomotion animation</li>
+<li>Menu and UI art</li>
 <li>Motion capture / mocap</li>
 <li>No audio</li>
 <li>No visuals</li>
@@ -3185,7 +3297,7 @@ This element will typically be repeated.
 </ul>
 </details>
 
-### 6U. Style [R][+]
+### 6W. Style [R][+]
 
 Definition: "The predominant and recognizable [artistic tendencies] and appearance of" the platform edition as demonstrated by the gameplay footage (Lee et al., "VGMS 4.2," 2024)
 
@@ -3248,7 +3360,7 @@ Use the "Gameplay Footage Note" to further describe the style(s).
 </ul>
 </details>
 
-### 6V. Interface [R][+]
+### 6X. Interface [R][+]
 
 Definition: The means by which players interact or communicate with the game and each other in the gameplay footage; also, how the game prompts and transforms input into output in the gameplay footage
 
@@ -3273,7 +3385,7 @@ Common interfaces include menus, maps, popups, graphic overlays, and heads-up di
 <li>Crafting menu / screen</li>
 <li>Credits sequence / screen</li>
 <li>Decals and liveries menu</li>
-<li>Dialogue menu / speech screen</li>
+<li>Dialogue / dialogue menu / speech screen</li>
 <li>Difficulty select screen</li>
 <li>Equipping / loadout menu</li>
 <li>Gallery / gallery menu</li>
@@ -3332,7 +3444,7 @@ Common interfaces include menus, maps, popups, graphic overlays, and heads-up di
 </ul>
 </details>
 
-### 6W. Experience [R][+]
+### 6Y. Experience [R][+]
 
 Definition: An emotion, feeling, or range of emotions and feelings experienced by the player when the gameplay footage was recorded
 
@@ -3414,7 +3526,7 @@ Use the "Gameplay Footage Note" to further describe the experience(s).
 </ul>
 </details>
 
-### 6X. Transaction [R][+]
+### 6Z. Transaction [R][+]
 
 Definition: Purchases and forms of monetization that appear in, or are indexed by, the gameplay footage
 
@@ -3443,7 +3555,7 @@ Select "No transaction" if the footage contains no observable purchase or form o
 </ul>
 </details>
 
-### 6Y. Metagaming [R][+]
+### 6AA. Metagaming [R][+]
 
 Definition: Acts of play appearing in the gamemplay footage that "involve or consider resources that are 'beyond' the scope or control of what players . . . collectively consider to be the 'right and correct game'" (Carter et al. 2012)
 
@@ -3500,7 +3612,7 @@ The "Current meta" option applies to the meta as of the date of play and recordi
 </ul>
 </details>
 
-### 6Z. Gameplay Trope [+]
+### 6BB. Gameplay Trope [+]
 
 Definition: "A generally recognizable [gameplay] device or convention [appearing in the footage]. [Gameplay] tropes rely on culturally mediated expectations to expedite the development of [mechanics, action, agency, experiences, and] events. When overused or oversimplified, tropes often come at the expense of fair and inclusive representations" (Lee et al., "VGMS 4.2," 2024)
 
@@ -3568,6 +3680,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 <li>Optional party member</li>
 <li>Overheating</li>
 <li>Personality mechanic</li>
+<li>Pettable animal</li>
 <li>Power-up motif</li>
 <li>Power equals rarity / hard-to-acquire item</li>
 <li>Purely aesthetic customization</li>
@@ -3605,7 +3718,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 </ul>
 </details>
 
-### 6AA. Environment Trope [+]
+### 6CC. Environment Trope [+]
 
 Definition: "A generally recognizable [worldbuilding] device or [environment design] convention [appearing in the footage]. [Environment] tropes rely on culturally mediated expectations to expedite the development of [atmospheres and experiences as well as the traversal of biomes, built environments, and locations]. When overused or oversimplified, tropes often come at the expense of fair and inclusive representations" (Lee et al., "VGMS 4.2," 2024)
 
@@ -3720,7 +3833,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 </ul>
 </details>
 
-### 6BB. Progression Trope [+]
+### 6DD. Progression Trope [+]
 
 Definition: "A generally recognizable [progression] device or [level design] convention [appearing in the footage]. [Progression] tropes rely on culturally mediated expectations to expedite [advancement, acknowledge attempts to advance, or afford players with a sense of progress, achievement, or productivity]. When overused or oversimplified, tropes often come at the expense of fair and inclusive representations" (Lee et al., "VGMS 4.2," 2024).
 
@@ -3783,6 +3896,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 <li>Informing the fourth wall / PC's intrapersonal communication</li>
 <li>Instant death</li>
 <li>Involuntary group split</li>
+<li>Item required to proceed</li>
 <li>Kill screen</li>
 <li>Kingmaker scenario</li>
 <li>Last lousy point</li>
@@ -3851,7 +3965,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 </ul>
 </details>
 
-### 6CC. Narrative Trope [+]
+### 6EE. Narrative Trope [+]
 
 Definition: "A generally recognizable narrative device or [storytelling] convention [appearing in the footage]. [Narrative] tropes rely on culturally mediated expectations to expedite the development of [stories, plots, beats, arcs, experiences, and] events. When overused or oversimplified, tropes often come at the expense of fair and inclusive representations" (Lee et al., "VGMS 4.2," 2024)
 
@@ -3966,6 +4080,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 <li>Sanity slippage / driven to madness or misanthropy</li>
 <li>Seal the breach</li>
 <li>Sell what you love / I ran out of cash</li>
+<li>Silent protagonist / heroic mime</li>
 <li>Significant wardrobe change</li>
 <li>Static role, exchangeable character</li>
 <li>Superpowers for a day</li>
@@ -3985,7 +4100,7 @@ See [TV Tropes](https://tvtropes.org/pmwiki/pmwiki.php/Main/VideoGameTropes) for
 </ul>
 </details>
 
-### 6DD. Character Trope
+### 6FF. Character Trope
 
 Definition: "A generally recognizable [representational] device or [storytelling] convention [appearing in the footage]. [Character] tropes rely on culturally mediated expectations to expedite the development of [story, action, agency, identification, player characters, non-player characters, experiences, and] events. When overused or oversimplified, tropes often come at the expense of fair and inclusive representations of vulnerable identities" (Lee et al., "VGMS 4.2," 2024)
 
@@ -3993,7 +4108,7 @@ A controlled vocabulary for this element will be available after we conduct addi
 
 *text input field* 
 
-### 6EE. Content Warning [R]
+### 6GG. Content Warning [R]
 
 Definition: A written statement that lists aspects of the footage that may be upsetting, offensive, challenging, or graphic; it should also note when the footage contains flashes, if applicable
 
@@ -4001,7 +4116,7 @@ Write "No content warning" if the footage does not contain flashes or material t
 
 *text input field* 
 
-### 6FF. Gameplay Footage Note
+### 6HH. Gameplay Footage Note
 
 Definition: "Any other notable characteristics of the" gameplay footage that are "not captured in other fields" of this metadata schema (Lee et al., "VGMS 4.2," 2024)
 
