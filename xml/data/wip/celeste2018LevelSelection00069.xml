@@ -9,21 +9,20 @@
          <platform>Nintendo Switch</platform>
       </platforms>
       <engines>
-         <engine>Custom-built engine</engine>
-         <!-- need to update the schema: the devs write, "FNA and MonoGame are ports of XNA, and we use them to build the game cross-platform (Mac/Linux/Consoles). We could cut out XNA entirely and just use FNA for PC versions, but haven’t felt the need to yet." -->
+         <engine>MonoGame / XNA</engine>
+         <engine>FNA</engine>
       </engines>
       <developers>
          <developer>Maddy Makes Games</developer>
          <developerLocation>Canada / British Columbia</developerLocation>
       </developers>
       <publishers>
-         <publisher type="pclIndie" >Maddy Makes Games</publisher>
-         <!-- it was also self-published; ask Illya how to add this alongside "indie" to publisher type" --> 
+         <publisher type="pclIndie pclSelf-published">Maddy Makes Games</publisher> 
       </publishers>
       <platformEditionNote>Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
    </platformEdition>
    <gameplayFile length="00:19" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
-      <clipTitle>World Map and Level Selection</clipTitle>
+      <clipTitle>Mount Celeste Level Selection</clipTitle>
       <commentaryTypes>
          <commentaryType>No commentary</commentaryType>
       </commentaryTypes>
@@ -90,39 +89,29 @@
          <builtEnv>Castle / fortress</builtEnv>
          <builtEnv>Shack</builtEnv>
          <builtEnv>Hotel / inn</builtEnv>
-         
-<!-- need to add church/temple to CV for builtenv; add resort to hotel / inn? --> 
+         <builtEnv>Church / cathedral / chapel / temple</builtEnv>
       </builtEnvs>
       <transportModes>
          <transportMode>No means of transport</transportMode>
       </transportModes>
       <items>
-         <item> No items</item>
+         <item>No items</item>
       </items>
       <atmospheres>
          <atmosphere>Dangerous</atmosphere>
       </atmospheres>
       <playerCharacters>
-         <playerCharacter>Adult (implicit)</playerCharacter>
-         <playerCharacter>Canadian (explicit)</playerCharacter>
-         <playerCharacter>Female (explicit)</playerCharacter>
-         <playerCharacter>North American (explicit)</playerCharacter>
-         <playerCharacter>PC can die (explicit)</playerCharacter>
-         <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
-         <playerCharacter>Trans (implicit)</playerCharacter>
-         <playerCharacter>White (explicit)</playerCharacter>
-         <playerCharacterNames>Madeline</playerCharacterNames>
+         <playerCharacter>No player character</playerCharacter>         <playerCharacterNames>Animated icon of Madeline for level selection</playerCharacterNames>
       </playerCharacters>  
       <nonPlayerCharacters>
          <nonPlayerCharacter>No non-player character
          <nonPlayerCharacterNames>No non-player character</nonPlayerCharacterNames>
       </nonPlayerCharacters>
       <mechanics>
-         <mechanic>No No mechanic</mechanic>
+         <mechanic>No mechanic</mechanic>
       </mechanics>
       <timekeepingTypes>
          <timekeepingType>Time manipulation</timekeepingType>
-         <!-- need something for time spent in menus? --> 
       </timekeepingTypes>
       <progressionTypes>
          <progressionType>Vertical movement</progressionType>
@@ -135,10 +124,7 @@
          <asset>Original soundtrack</asset>
          <asset>Icons / buttons</asset>
          <asset>Character art</asset>
-         <asset>Environment art / scenery</asset>
-         
-         <!-- add map to asserts? -->
-         
+         <asset>Environment art / scenery</asset>      
       </assets>
       <styles>
          <style>Cartoon / anime</style>
@@ -173,7 +159,8 @@
          <gameStudiesTopic>Worldbuilding and worldviews</gameStudiesTopic>
          <gameStudiesTopic>Motivation / clear and attainable outcomes</gameStudiesTopic>
          <gameStudiesTopic>Canadian game studies</gameStudiesTopic>
-         <gameStudiesTopic>Environment design / interactive environments</gameStudiesTopic>
+         <gameStudiesTopic>Interface design / UI design</gameStudiesTopic>
+         <gameStudiesTopic>Inclusive design / access needs</gameStudiesTopic>
       </gameStudiesTopics>
       <mediaStudiesTopics>        
          <mediaStudiesTopic>Interfaces</mediaStudiesTopic>

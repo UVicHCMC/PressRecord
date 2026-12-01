@@ -1177,6 +1177,7 @@
                      <valItem ident="Flare3D"/>
                      <valItem ident="Flash (Adobe)"/>
                      <valItem ident="Flixel"/>
+                     <valItem ident="FNA"/>
                      <valItem ident="ForgeLight"/>
                      <valItem ident="Fox Engine"/>
                      <valItem ident="Freescape"/>
@@ -1491,6 +1492,7 @@
                      <valItem ident="In-game help / guidance / tips"/>
                      <valItem ident="Infinite items"/>
                      <valItem ident="Interactive tutorial"/>
+                     <valItem ident="Invincibility" />
                      <valItem ident="Manual save"/>
                      <valItem ident="No accessibility features"/>
                      <valItem ident="No blood or gore"/>
@@ -2082,8 +2084,9 @@
                <desc>Controlled vocabulary (adapted, with changes and additions, from Poff and Atari 2025 and Lee et al., <q>Controlled Vocabulary for Setting,</q> 2024.</desc>
                <content>
                   <valList type="closed">
+                     <valItem ident="Air"/>
                      <valItem ident="Airplane"/>
-                     <valItem ident="Airship"/>
+                     <valItem ident="Airship / blimp" />
                      <valItem ident="All-terrain vehicle"/>
                      <valItem ident="Bicycle / bike"/>
                      <valItem ident="Boat / sailboat / steamboat / yacht"/>
@@ -2105,12 +2108,13 @@
                      <valItem ident="Fictional species"/>
                      <valItem ident="Fictional technology"/>
                      <valItem ident="Fictional vehicle"/>
-                     <valItem ident="Gliding"/>
+                     <valItem ident="Glider"/>
                      <valItem ident="Helicopter"/>
                      <valItem ident="Hot air balloon"/>
                      <valItem ident="Hoverboard"/>
                      <valItem ident="Hovercraft"/>
                      <valItem ident="Kart / go kart"/>
+                     <valItem ident="Land"/>
                      <valItem ident="Llama"/>
                      <valItem ident="Mecha / giant robot"/>
                      <valItem ident="Minecart"/>
@@ -2118,7 +2122,6 @@
                      <valItem ident="No means of transport"/>
                      <valItem ident="Pipe / warp pipe"/>
                      <valItem ident="Portal / fast travel / teleportation"/>
-                     <valItem ident="Running"/>
                      <valItem ident="Skateboard"/>
                      <valItem ident="Skates"/>
                      <valItem ident="Skis"/>
@@ -2127,7 +2130,6 @@
                      <valItem ident="Snowmobile"/>
                      <valItem ident="Spacecraft / spaceship"/>
                      <valItem ident="Submarine"/>
-                     <valItem ident="Swimming"/>
                      <valItem ident="Tank"/>
                      <valItem ident="Taxi"/>
                      <valItem ident="Time machine"/>
@@ -2137,9 +2139,8 @@
                      <valItem ident="Truck"/>
                      <valItem ident="Tube"/>
                      <valItem ident="Unicorn"/>
-                     <valItem ident="Walking"/>
+                     <valItem ident="Water" />
                      <valItem ident="Wheelchair"/>
-                     <valItem ident="Wings / flight"/>
                      <valItem ident="Zipline"/>
                   </valList>
                </content>
@@ -2664,6 +2665,8 @@
                      <valItem ident="Demon hunter (implicit)"/>
                      <valItem ident="Disabled (explicit)"/>
                      <valItem ident="Disabled (implicit)"/>
+                     <valItem ident="Doppelgänger / shadow doppelgänger (explicit)"/>
+                     <valItem ident="Doppelgänger / shadow doppelgänger (implicit)"/>
                      <valItem ident="Dragon (explicit)"/>
                      <valItem ident="Dragon (implicit)"/>
                      <valItem ident="Druid (explicit)"/>
@@ -2946,6 +2949,7 @@
                      <valItem ident="Caretaking"/>
                      <valItem ident="Carrying"/>
                      <valItem ident="Chaining"/>
+                     <valItem ident="Chasing"/>
                      <valItem ident="Choosing"/>
                      <valItem ident="Cleaning / washing"/>
                      <valItem ident="Clicking"/>
@@ -2958,6 +2962,7 @@
                      <valItem ident="Crafting"/>
                      <valItem ident="Crawling / dungeon crawling"/>
                      <valItem ident="Dancing"/>
+                     <valItem ident="Dashing"/>
                      <valItem ident="Dating"/>
                      <valItem ident="Dealing"/>
                      <valItem ident="Deckbuilding"/>
@@ -2985,12 +2990,14 @@
                      <valItem ident="Fetching"/>
                      <valItem ident="Fighting / kicking / punching"/>
                      <valItem ident="Fishing"/>
+                     <valItem ident="Floating"/>
                      <valItem ident="Flying"/>
                      <valItem ident="Foraging / gathering"/>
                      <valItem ident="Gardening"/>
                      <valItem ident="Grabbing"/>
                      <valItem ident="Hacking"/>
                      <valItem ident="Healing"/>
+                     <valItem ident="Herding"/>
                      <valItem ident="Hiding"/>
                      <valItem ident="Hitting"/>
                      <valItem ident="Hunting"/>
@@ -3072,14 +3079,15 @@
                <desc>Controlled vocabulary adapted from Poff and Atari 2025.</desc>
                <content>
                   <valList type="closed">
+                     <valItem idenr="Diegetic time manipulation"/>
                      <valItem ident="Event-driven clock"/>
                      <valItem ident="In-universe clock"/>
                      <valItem ident="Matches"/>
+                     <valItem idenr="Non-diegetic time manipulation"/>
                      <valItem ident="Real-time"/>
                      <valItem ident="Rounds"/>
                      <valItem ident="Runs"/>
                      <valItem ident="System clock / persistent"/>
-                     <valItem ident="Time manipulation"/>
                      <valItem ident="Turn-based"/>
                   </valList>
                </content>
@@ -3449,6 +3457,7 @@
                      <valItem ident="Level art"/>
                      <valItem ident="Licensed music"/>
                      <valItem ident="Locomotion animation"/>
+                     <valItem ident="Menu and UI art" />
                      <valItem ident="Motion capture / mocap"/>
                      <valItem ident="No audio"/>
                      <valItem ident="No visuals"/>

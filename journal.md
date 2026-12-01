@@ -1,6 +1,10 @@
 # Press Record Project Journal
 
-Jentery, RAs, and the HCMC maintain this journal for the [Press Record](https://uvicpraxis.github.io/pressrecord.html) project. 
+Jentery, RAs, and the HCMC maintain this journal for the [Press Record](https://uvicpraxis.github.io/pressrecord.html) project.
+
+## 30 Nov 2206: Jentery 
+
+I added another XML record for *Celeste*, and IT, MR, and I edited three *Celeste* records and updated the ODD.   
 
 ## 29 Nov 2026: Jentery
 
