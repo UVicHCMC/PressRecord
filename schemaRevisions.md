@@ -37,6 +37,13 @@ Add corrections and your suggestions to this document as you complete XML record
 14. Add "Chef / cook" to the CVs for "PC" and "NPC." (made on 25 Nov 2026)
 15. Add "Voucher / coupon" to the CV for "Items." (made on 25 Nov 2026)
 16. Add "Item required to proceed" to the CV for "Progression Trope." (made on 25 Nov 2026)
+17. Add "FNA" to the CV for "Engines" (made on 30 Nov 2026). 
+18. Add "Air," "Airship / blimp," "Glider," "Land," and "Water" to the CV for "Means of Transport" (made on 30 Nov 2026). 
+19. Add "Doppelgänger / shadow doppelgänger (explicit) / (implicit)" to the CV for "Non-Player Character" (made on 30 Nov 2026). 
+20. Add "Chasing," "Dashing," "Floating," and "Herding" to the CV for "Mechanics" (made on 30 Nov 2026).
+21. Add "Diegetic time manipulation" and "Non-diegetic time manipulation" to replace "Time Manipulation" to the CV for "Timekeeping" (made on 30 Nov 2026). 
+22. Add "Menu and AI art" to the CV for "Assets" (made on 30 Nov 2026). 
+23. Add "Invincibility" to the CV for "Accessibility" (made on 30 Nov 2026). 
 
 ## Suggestions (Committed to DOCX/PDF)
 
