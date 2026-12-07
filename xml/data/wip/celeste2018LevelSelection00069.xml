@@ -17,7 +17,7 @@
          <developerLocation>Canada / British Columbia</developerLocation>
       </developers>
       <publishers>
-         <publisher type="pclIndie pclSelf-published">Maddy Makes Games</publisher> 
+         <publisher type="pclIndie Self-published">Maddy Makes Games</publisher> 
       </publishers>
       <platformEditionNote>Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
    </platformEdition>
@@ -30,7 +30,10 @@
          <chatType>No chat</chatType>
       </chatTypes>
       <gameplayAttribution>Jentery Sayers</gameplayAttribution>
+      <metadataAttribution>Maya Roddick</metadataAttribution>
+      <metadataAttribution>Beckett Sayers</metadataAttribution>
       <metadataAttribution>Jentery Sayers</metadataAttribution>
+      <metadataAttribution>Izzy Tobias</metadataAttribution>
       <filename>celeste2018LevelSelection00069.mp4</filename> <!--Video clip filename. Must match the XML file name except for the file type/extension--> 
       <gameplayFileNote></gameplayFileNote>
    </gameplayFile>
@@ -48,9 +51,10 @@
       <language>English</language>
       <accessibilityFeatures>
          <accessibilityFeature>Assist mode</accessibilityFeature>         
+         <accessibilityFeature>Skip level</accessibilityFeature>         
       </accessibilityFeatures>
       <mods></mods>
-      <gameplaySettingsNote>The game was played using a Nintendo Pro Controller.</gameplaySettingsNote>
+      <gameplaySettingsNote>The game was played using a Nintendo Pro Controller. The game features a "chapter skip" option.</gameplaySettingsNote>
    </gameplaySettings>
    <gameplayFootage>
       <playTypes>
@@ -58,7 +62,7 @@
       </playTypes>
       <gameplayGenres>
          <gameplayGenre>Adventure / story-driven</gameplayGenre>
-         <gameplaySubgenre>Platformer / precision platformer</gameplaySubgenre>
+         <gameplaySubgenre>Platformer / precision platformer</gameplaySubgenre
       </gameplayGenres>
       <narrativeGenres>
          <narrativeGenre>Adventure</narrativeGenre>
@@ -77,6 +81,7 @@
       </locations>
       <timePeriods>
          <timePeriod>Contemporary</timePeriod>
+         <timePeriod>2010s</timePeriod>
       </timePeriods>
       <biomes>
          <biome>Mountains</biome>
@@ -111,7 +116,7 @@
          <mechanic>No mechanic</mechanic>
       </mechanics>
       <timekeepingTypes>
-         <timekeepingType>Time manipulation</timekeepingType>
+         <timekeepingType>Non-diegetic time / time spent in menus</timekeepingType>
       </timekeepingTypes>
       <progressionTypes>
          <progressionType>Vertical movement</progressionType>

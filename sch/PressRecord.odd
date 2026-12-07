@@ -3086,7 +3086,7 @@
                      <valItem ident="File timer / hours and minutes played"/>
                      <valItem ident="Level or chapter timer"/>
                      <valItem ident="Matches / timed matches"/>
-                     <valItem idenr="Non-diegetic time / time spent in menus"/>
+                     <valItem ident="Non-diegetic time / time spent in menus"/>
                      <valItem ident="Real-time / time passes continously"/>
                      <valItem ident="Real-world clock"/>
                      <valItem ident="Rounds / timed rounds"/>

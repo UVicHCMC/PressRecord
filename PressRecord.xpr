@@ -333,7 +333,7 @@
                         <scenarioAssociation-array>
                             <scenarioAssociation>
                                 <field name="url">
-                                    <String>xml/data/wip/celeste2018AssistMode00067.xml</String>
+                                    <String>sch/PressRecord.odd</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
@@ -354,6 +354,26 @@
                             <scenarioAssociation>
                                 <field name="url">
                                     <String>xml/data/wip/celeste2018LevelSelection00069.xml</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>Build PressRecord ODD to Schema and Documentation</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>ANT</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                            <scenarioAssociation>
+                                <field name="url">
+                                    <String>xml/data/wip/celeste2018AssistMode00067.xml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
@@ -434,26 +454,6 @@
                             <scenarioAssociation>
                                 <field name="url">
                                     <String>xml/data/wip/norwoodSuite2017TalkingToTheBand00014.xml</String>
-                                </field>
-                                <field name="scenarioIds">
-                                    <list>
-                                        <String>Build PressRecord ODD to Schema and Documentation</String>
-                                    </list>
-                                </field>
-                                <field name="scenarioTypes">
-                                    <list>
-                                        <String>ANT</String>
-                                    </list>
-                                </field>
-                                <field name="scenarioStorageLocations">
-                                    <list>
-                                        <Byte>2</Byte>
-                                    </list>
-                                </field>
-                            </scenarioAssociation>
-                            <scenarioAssociation>
-                                <field name="url">
-                                    <String>sch/PressRecord.odd</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
