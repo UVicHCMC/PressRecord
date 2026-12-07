@@ -9,8 +9,8 @@
          <platform>Nintendo Switch</platform>
       </platforms>
       <engines>
-         <engine>Custom-built engine</engine>
-         <!-- need to update the schema: the devs write, "FNA and MonoGame are ports of XNA, and we use them to build the game cross-platform (Mac/Linux/Consoles). We could cut out XNA entirely and just use FNA for PC versions, but haven’t felt the need to yet." -->
+         <engine>MonoGame / XNA</engine>
+         <engine>FNA</engine>
       </engines>
       <developers>
          <developer>Maddy Makes Games</developer>
@@ -20,9 +20,9 @@
          <publisher type="pclIndie" >Maddy Makes Games</publisher>
          <!-- it was also self-published; ask Illya how to add this alongside "indie" to publisher type" --> 
       </publishers>
-      <platformEditionNote>Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
+      <platformEditionNote>Originally released in 2015 as a PICO-8 game. Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
    </platformEdition>
-   <gameplayFile length="04:01" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
+   <gameplayFile length="04:02" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
       <clipTitle>Experimenting with the Game's Assist Mode</clipTitle>
       <commentaryTypes>
          <commentaryType>No commentary</commentaryType>
@@ -54,6 +54,9 @@
          <accessibilityFeature>Assist mode</accessibilityFeature>         
          <accessibilityFeature>Customized cool-down period</accessibilityFeature>
          <accessibilityFeature>Customized game speed</accessibilityFeature>
+         <accessibilityFeature>Text highlighting</accessibilityFeature>
+         <accessibilityFeature>Visually indicated speech</accessibilityFeature>
+         <accessibilityFeature>Visually indicated movement</accessibilityFeature>
       </accessibilityFeatures>
       <mods></mods>
       <gameplaySettingsNote>The game was played using a Nintendo Pro Controller.</gameplaySettingsNote>
@@ -88,6 +91,7 @@
       </locations>
       <timePeriods>
          <timePeriod>Contemporary</timePeriod>
+         <timePeriod>2010s</timePeriod>
       </timePeriods>
       <biomes>
          <biome>Mountains</biome>
@@ -99,9 +103,9 @@
          <builtEnv>Bridge</builtEnv>
       </builtEnvs>
       <transportModes>
-         <transportMode>Walking</transportMode>
-         <transportMode>Running</transportMode>
-         <transportMode>Swimming</transportMode>
+         <transportMode>Land</transportMode>
+         <transportMode>Air</transportMode>
+         <transportMode>Water</transportMode>
       </transportModes>
       <items>
          <item>Fruit / fruit product</item>
@@ -113,9 +117,8 @@
          <atmosphere>Accessible</atmosphere>  
          <atmosphere>Beautiful</atmosphere> 
          <atmosphere>Serene</atmosphere>
-         <atmosphere>Pensive</atmosphere>
-         <atmosphere>Hopeful</atmosphere>
          <atmosphere>Bright</atmosphere>
+         <atmosphere>Hopeful</atmosphere>
       </atmospheres>
       <playerCharacters>
          <playerCharacter>Adult (implicit)</playerCharacter>
@@ -126,6 +129,7 @@
          <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
          <playerCharacter>PC has pink hair (explicit)</playerCharacter>
          <playerCharacter>Trans (implicit)</playerCharacter>
+         <playerCharacter>Trans (explicit)</playerCharacter>
          <playerCharacter>White (explicit)</playerCharacter>
          <playerCharacterNames>Madeline</playerCharacterNames>
       </playerCharacters>  
@@ -145,8 +149,10 @@
          <mechanic>Dashing</mechanic>
       </mechanics>
       <timekeepingTypes>
-         <timekeepingType>Event-driven clock</timekeepingType>
-         <timekeepingType>Time manipulation</timekeepingType>
+         <timekeepingType>Event-driven / time according to character progress</timekeepingType>
+         <timekeepingType>Real-time / time passes continously</timekeepingType>
+         <timekeepingType>Time manipulation mechanics / time as resource</timekeepingType>
+         <timekeepingType>File timer / hours and minutes played</timekeepingType>
       </timekeepingTypes>
       <progressionTypes>
          <progressionType>Checkpoint</progressionType>
@@ -166,7 +172,7 @@
          <theme>Dreams / hopes</theme> 
          <theme>Perseverance</theme> 
          <theme>Personal growth / maturity</theme> 
-         <theme>Health / healing / medicine</theme>
+         <theme>Mental health</theme>
          <theme>Gender / gender expression</theme>
          <theme>Identity / self-image</theme>
          <theme>Progress</theme>
@@ -189,9 +195,16 @@
          <asset>Locomotion animation</asset>
          <asset>Sound effects / SFX</asset>
          <asset>Tilesets</asset>
+         <asset>Foliage / terrain</asset>
+         <asset>Foley sound</asset>
+         <asset>Menu and UI art</asset>
+         <asset>Particle effects</asset>
+         <asset>Visual effects / VFX</asset>
+         <asset>Photographs</asset>
+         <asset>Gauges</asset>
+         <asset>Level art</asset>
       </assets>
       <styles>
-         <style>Flat / superflat</style>
          <style>Low fidelity / lo-fi</style>
          <style>Pixel art</style>
          <style>Cartoon / anime</style>
@@ -201,32 +214,50 @@
        <interface>Map / area map / world map</interface>
          <interface>Stage / level select</interface>
          <interface>Mode select screen</interface>
+         <interface>Clock / timer</interface>
+         <interface>Collectables / collections menu</interface>
+         <interface>Difficulty select screen</interface>
+         <interface>Hub menu</interface>
+         <interface>Pause screen</interface>
       </interfaces>
       <experiences>
-         <experience></experience>
+         <experience>Curiosity</experience>
       </experiences>
       <transactions>
          <transaction>No transaction</transaction>
       </transactions>
       <metagamingTypes>
-         <metagamingType></metagamingType>
+         <metagamingType>God mode</metagamingType>
+         <metagamingType>Testing the system</metagamingType>
       </metagamingTypes>
       <tropes>
-         <gameplayTrope></gameplayTrope>
-         <environmentTrope></environmentTrope>
-         <progressionTrope></progressionTrope>
-         <narrativeTrope></narrativeTrope>
+         <gameplayTrope>Cooldown</gameplayTrope>
+         <gameplayTrope>Some dexterity required</gameplayTrope>
+         <gameplayTrope>Power-up motif</gameplayTrope>
+         <environmentTrope>Level in the clouds / world in the sky</environmentTrope>
+         <environmentTrope>Weather effects / weather gameplay mechanic</environmentTrope>
+         <progressionTrope>Respawn point</progressionTrope>
+         <narrativeTrope>Declaration of personal independence</narrativeTrope>
+         <narrativeTrope>Journey to the sky</narrativeTrope>
+         <narrativeTrope>Quest for identity</narrativeTrope>
          <characterTrope></characterTrope>
       </tropes>
-      <contentWarning></contentWarning>
+      <contentWarning>No content warning</contentWarning>
       <gameplayFootageNote>Celeste takes place on "Celeste Mountain," a fictional mountain inspired by a real mountain located on Vancouver Island, British Columbia.</gameplayFootageNote>
    </gameplayFootage>
    <gameplayInstruction>
       <gameStudiesTopics>
          <gameStudiesTopic>Ludonarrative resonance</gameStudiesTopic>
+         <gameStudiesTopic>Disability game studies</gameStudiesTopic>
+         <gameStudiesTopic>Difficulty, failure, and frustration in games</gameStudiesTopic>
+         <gameStudiesTopic>Games by 2SLGBTQI+ developers</gameStudiesTopic>
+         <gameStudiesTopic>Games by women and femme developers</gameStudiesTopic>
+         <gameStudiesTopic>Inclusive design / access needs</gameStudiesTopic>
+         <gameStudiesTopic>Indie games / independent and self-published games</gameStudiesTopic>
+         <gameStudiesTopic>Canadian game studies</gameStudiesTopic>
       </gameStudiesTopics>
       <mediaStudiesTopics>        
-         <mediaStudiesTopic></mediaStudiesTopic>
+         <mediaStudiesTopic>Communities and cultures</mediaStudiesTopic>
       </mediaStudiesTopics>
       <gameplayInstructionNote></gameplayInstructionNote>
    </gameplayInstruction>
