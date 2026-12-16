@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameplayRecord xmlns="http://hcmc.uvic.ca/ns/PressRecord" xml:id="" status="Incomplete"> <!-- use status to record the metadata record status -->
+   <platformEdition>
+      <title>Amnesia: The Dark Descent</title>
+      <release type="rtInitOrOrigRelease" year="2010"/> <!-- a release can have multiple types separated by whitespace, but only one release per record -->
+      <platforms>
+         <platform></platform> <!-- izzynote: I don't know what platform this was recorded on  -->
+      </platforms>
+      <engines>
+         <engine>HPL Engine</engine>
+      </engines>
+      <developers>
+         <developer>Frictional Games</developer>
+         <developerLocation>Sweden</developerLocation>
+      </developers>
+      <publishers>
+         <publisher type="pclIndie"></publisher>
+      </publishers>
+      <platformEditionNote></platformEditionNote>
+   </platformEdition>
+   <gameplayFile length="00:40" date=""> <!-- Clip length (MM:SS) and date recorded -->
+      <clipTitle>Castle Creaking And Storm Sounds</clipTitle>
+      <commentaryTypes>
+         <commentaryType>No commentary</commentaryType>
+      </commentaryTypes>
+      <chatTypes>
+         <chatType>No chat</chatType>
+      </chatTypes>
+      <gameplayAttribution>Asia</gameplayAttribution>
+      <metadataAttribution>Izzy Tobias</metadataAttribution>
+      <filename>amnesiaTheDarkDescent2010CastleCreakingAndStormSounds00337</filename> <!--Video clip filename. Must match the XML file name except for the file type/extension--> 
+      <gameplayFileNote></gameplayFileNote>
+   </gameplayFile>
+   <gameplaySettings>
+      <inputDevices>
+         <inputDevice></inputDevice> <!-- izzynote: I don't know what input device was used -->
+      </inputDevices>
+      <connectivityTypes>
+         <connectivityType>Offline</connectivityType>
+      </connectivityTypes>
+      <numPlayers>1</numPlayers> <!-- Must be a number OR either '11-50' or '51 or more' -->
+      <gameplayModes>
+         <gameplayMode>Normal / moderate</gameplayMode>
+      </gameplayModes>
+      <language>English</language>
+      <accessibilityFeatures>
+         <accessibilityFeature>No accessibility features</accessibilityFeature>
+      </accessibilityFeatures>
+      <mods></mods>
+      <gameplaySettingsNote></gameplaySettingsNote>
+   </gameplaySettings>
+   <gameplayFootage>
+      <playTypes>
+         <playType>Single-player</playType>
+      </playTypes>
+      <gameplayGenres>
+         <gameplayGenre>Adventure / story-driven</gameplayGenre>
+         <gameplayGenre>Action</gameplayGenre>
+         <gameplaySubgenre>Cryptic puzzle</gameplaySubgenre>
+         <gameplaySubgenre>Stealth</gameplaySubgenre>
+         <gameplaySubgenre>Survival</gameplaySubgenre><!--no horror subgenre? -->
+      </gameplayGenres>
+      <narrativeGenres>
+         <narrativeGenre>Horror</narrativeGenre>
+         <narrativeSubgenre>Body horror</narrativeSubgenre>
+         <narrativeSubgenre>Cosmic horror / eldritch horror</narrativeSubgenre>
+         <narrativeSubgenre>Psychological</narrativeSubgenre>
+         <narrativeSubgenre>Suspense</narrativeSubgenre>
+      </narrativeGenres>
+      <dimensionsPerspectives>
+         <dimensionPerspective>1st-person / first-person</dimensionPerspective>
+      </dimensionsPerspectives>
+      <locations>
+         <location>Europe</location>
+      </locations>
+      <timePeriods>
+         <timePeriod>1830s</timePeriod>
+      </timePeriods>
+      <biomes>
+         <biome>Forest / woodlands</biome>
+      </biomes>
+      <builtEnvs>
+         <builtEnv>Castle / fortress</builtEnv>
+         <builtEnv>Dungeon</builtEnv>
+         <builtEnv>Door</builtEnv>
+      </builtEnvs>
+      <transportModes>
+         <transportMode>Land</transportMode>
+      </transportModes>
+      <items>
+         <item>No items</item>
+      </items>
+      <atmospheres>
+         <atmosphere>Threatening</atmosphere>
+         <atmosphere>Ominous</atmosphere>
+         <atmosphere>Unpredictable</atmosphere>
+         <atmosphere>Haunting</atmosphere>
+         <atmosphere>Intense</atmosphere>
+         <atmosphere>Scary</atmosphere>
+      </atmospheres>
+      <playerCharacters>
+         <playerCharacter>Adult (explicit)</playerCharacter>
+         <playerCharacter>Male (explicit)</playerCharacter>
+         <playerCharacter>Amnesiac (explicit)</playerCharacter>
+         <playerCharacter>European (explicit)</playerCharacter>
+         <playerCharacter>PC cannot be customized (explicit)</playerCharacter>
+         <playerCharacter>Scholar / academic (explicit)</playerCharacter>
+         <playerCharacter>White (implicit)</playerCharacter>
+      </playerCharacters>
+      <playerCharacterNames>Daniel</playerCharacterNames>
+      <nonPlayerCharacters>
+         <nonPlayerCharacter>Monster (implicit)</nonPlayerCharacter>
+      </nonPlayerCharacters>
+      <nonPlayerCharacterNames>The Shadow</nonPlayerCharacterNames>
+      <mechanics>
+         <mechanic>Walking</mechanic>
+         <mechanic>Listening</mechanic>
+      </mechanics>
+      <timekeepingTypes>
+         <timekeepingType>Real-time / time passes continously</timekeepingType>
+      </timekeepingTypes>
+      <progressionTypes>
+         <progressionType>Embedded story</progressionType>
+         <progressionType>Jumpscare / jump scare</progressionType>
+         <progressionType>Flashback / analepsis</progressionType>
+      </progressionTypes>
+      <themes>
+         <theme>Bravery / courage</theme>
+         <theme>European cultures and communities</theme>
+         <theme>Redemption / forgiveness</theme>
+         <theme>Memory / amnesia</theme>
+         <theme>Morality</theme>
+         <theme>Occult / witchcraft</theme>
+         <theme>Sanity / madness</theme>
+         <theme>Trauma</theme>
+         <theme>Violence / combat / war</theme>
+      </themes>
+      <assets>
+         <asset>Foley sound</asset>
+         <asset>3D models</asset>
+         <asset>Original soundtrack</asset>
+         <asset>Sound effects / SFX</asset>
+         <asset>Voice acting / barks</asset>
+         <asset>Textures</asset>
+      </assets>
+      <styles>
+         <style>Semi-realistic 3D</style>
+         <style>High fidelity / hi-fi</style>
+         <style>Gothic</style>
+      </styles>
+      <interfaces>
+         <interface>Tutorial overlay / guided tutorial</interface>
+      </interfaces>
+      <experiences>
+         <experience>Dread</experience>
+         <experience>Vulnerability</experience>
+         <experience>Confusion</experience>
+      </experiences>
+      <transactions>
+         <transaction>No transaction</transaction>
+      </transactions>
+      <metagamingTypes>
+         <metagamingType>Orthogame (no observable meta)</metagamingType>
+      </metagamingTypes>
+      <tropes>
+         <gameplayTrope>Hide-and-seek horror</gameplayTrope>
+         <gameplayTrope>No such thing as dehydration or hunger</gameplayTrope>
+         <gameplayTrope>Unbroken first-person perspective</gameplayTrope>
+         <environmentTrope>Foreboding architecture / malevolent architecture</environmentTrope>
+         <progressionTrope>Backtracking</progressionTrope>
+         <narrativeTrope></narrativeTrope>
+         <characterTrope></characterTrope>
+      </tropes>
+      <contentWarning>Loud noises, Sudden camera movement</contentWarning>
+      <gameplayFootageNote>Amnesia takes place in 1830's Prussia.</gameplayFootageNote>
+   </gameplayFootage>
+   <gameplayInstruction>
+      <gameStudiesTopics>
+         <gameStudiesTopic></gameStudiesTopic>
+      </gameStudiesTopics>
+      <mediaStudiesTopics>
+         <mediaStudiesTopic></mediaStudiesTopic>
+      </mediaStudiesTopics>
+      <gameplayInstructionNote></gameplayInstructionNote>
+   </gameplayInstruction>
+</gameplayRecord>
