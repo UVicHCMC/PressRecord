@@ -2,6 +2,14 @@
 
 Jentery, RAs, and the HCMC maintain this journal for the [Press Record](https://uvicpraxis.github.io/pressrecord.html) project.
 
+## 15 Dec 2026: Jentery 
+
+Updated template.xml in xml/data/wip
+
+## 7 Dec 2026: Jentery 
+
+IT, MR, and I continued to work on XML for *Celeste*. 
+
 ## 30 Nov 2206: Jentery 
 
 I added another XML record for *Celeste*, and IT, MR, and I edited three *Celeste* records and updated the ODD.   
