@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="../sch/PressRecord.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?> 
 <?xml-model href="../sch/PressRecord.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?> 
-<gameplayRecord xmlns="http://hcmc.uvic.ca/ns/PressRecord" xml:id="celeste2018BadalineFirstEncounter00068" status="Complete"> <!-- use status to record the metadata record status -->
+<gameplayRecord xmlns="http://hcmc.uvic.ca/ns/PressRecord" xml:id="celeste2018BadalineFirstEncounter00068" status="Incomplete"> <!-- use status to record the metadata record status -->
    <platformEdition>
       <title>Celeste</title>
       <release type="rtInitOrOrigRelease" year="2018"/> <!-- a release can have multiple types separated by whitespace, but only one release per record -->
@@ -9,7 +9,8 @@
          <platform>Nintendo Switch</platform>
       </platforms>
       <engines>
-         <engine>Custom-built engine</engine>
+         <engine>MonoGame / XNA</engine>
+         <engine>FNA</engine>
          <!-- need to update the schema: the devs write, "FNA and MonoGame are ports of XNA, and we use them to build the game cross-platform (Mac/Linux/Consoles). We could cut out XNA entirely and just use FNA for PC versions, but haven’t felt the need to yet." -->
       </engines>
       <developers>
@@ -20,9 +21,9 @@
          <publisher type="pclIndie" >Maddy Makes Games</publisher>
          <!-- it was also self-published; ask Illya how to add this alongside "indie" to publisher type" --> 
       </publishers>
-      <platformEditionNote>Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
+      <platformEditionNote>Originally released in 2015 as a PICO-8 game. Maddy Makes Games is based in Vancouver, British Columbia. Maddy Thorson wrote the story, Thorson and Noel Berry programmed the game, Lena Raine composed most of the soundtrack, and Berry, Amora Bettany, Gabby DaRienzo, and Pedro Medeiros made most of the art.</platformEditionNote>
    </platformEdition>
-   <gameplayFile length="02:21" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
+   <gameplayFile length="02:22" date="2020-12-02"> <!-- Clip length (MM:SS) and date recorded -->
       <clipTitle>First Encounter and Chase Sequence with Part of Me / Badaline </clipTitle>
       <commentaryTypes>
          <commentaryType>No commentary</commentaryType>
@@ -36,7 +37,6 @@
       <metadataAttribution>Jentery Sayers</metadataAttribution>
       <metadataAttribution>Izzy Tobias</metadataAttribution>
       <filename>celeste2018BadalineFirstEncounter00068.mp4</filename> <!--Video clip filename. Must match the XML file name except for the file type/extension--> 
-      <gameplayFileNote></gameplayFileNote>
    </gameplayFile>
    <gameplaySettings>
       <inputDevices>
@@ -51,11 +51,11 @@
       </gameplayModes>
       <language>English</language>
       <accessibilityFeatures>
-         <accessibilityFeature>Subtitles / captions</accessibilityFeature>    
          <accessibilityFeature>Text highlighting</accessibilityFeature>
          <accessibilityFeature>Visually indicated interactive object</accessibilityFeature>
          <accessibilityFeature>Visually indicated movement</accessibilityFeature>
          <accessibilityFeature>Visually indicated speech</accessibilityFeature>
+         <!-- add no text effects -->
       </accessibilityFeatures>
       <mods></mods>
       <gameplaySettingsNote>The game was played using a Nintendo Pro Controller.</gameplaySettingsNote>
@@ -90,19 +90,20 @@
       </locations>
       <timePeriods>
          <timePeriod>Contemporary</timePeriod>
+         <timePeriod>2010s</timePeriod>
       </timePeriods>
       <biomes>
          <biome>Mountains</biome>
          <biome>Tundra / snow / ice</biome>
          <biome>Ruins</biome>
+         <!-- add dream/dreamscape-->
       </biomes>
       <builtEnvs>
          <builtEnv>Castle / fortress</builtEnv>
          <builtEnv>Dungeon</builtEnv>
       </builtEnvs>
       <transportModes>
-         <transportMode>Walking</transportMode>
-         <transportMode>Running</transportMode>
+         <transportMode>Land</transportMode>
       </transportModes>
       <items>
          <item>Fruit / fruit product</item>
@@ -128,6 +129,7 @@
          <playerCharacter>PC has red or auburn hair (explicit)</playerCharacter>
          <playerCharacter>PC has blue hair (explicit)</playerCharacter>
          <playerCharacter>Trans (implicit)</playerCharacter>
+         <playerCharacter>Trans (explicit)</playerCharacter>
          <playerCharacter>White (explicit)</playerCharacter>
          <playerCharacterNames>Madeline</playerCharacterNames>
       </playerCharacters>  
@@ -139,6 +141,7 @@
          <nonPlayerCharacter>NPC has purple hair (explicit)</nonPlayerCharacter>
          <nonPlayerCharacter>Trans (implicit)</nonPlayerCharacter>
          <nonPlayerCharacter>White (implicit)</nonPlayerCharacter>
+         <nonPlayerCharacter>Doppelgänger / shadow doppelgänger (explicit)</nonPlayerCharacter>
          <nonPlayerCharacterNames>Badaline</nonPlayerCharacterNames>
          <nonPlayerCharacterNames>Part of You</nonPlayerCharacterNames>
          <nonPlayerCharacterNames>Part of Me</nonPlayerCharacterNames>
@@ -148,11 +151,14 @@
          <mechanic>Jumping</mechanic>
          <mechanic>Moving</mechanic>
          <mechanic>Talking / speaking</mechanic>
-         <!-- Need to add Dashing to the schema -->
+         <mechanic>Dashing</mechanic>
+         <mechanic>Climbing</mechanic>
+         <!-- add wall jump -->
       </mechanics>
       <timekeepingTypes>
-         <timekeepingType>Real-time</timekeepingType>
-         <timekeepingType>Event-driven clock</timekeepingType>
+         <timekeepingType>Event-driven / time according to character progress</timekeepingType>
+         <timekeepingType>File timer / hours and minutes played</timekeepingType>
+         <timekeepingType>Real-time / time passes continously</timekeepingType>
       </timekeepingTypes>
       <progressionTypes>
          <progressionType>Checkpoint</progressionType>
@@ -173,7 +179,7 @@
          <theme>Dreams / hopes</theme>
          <theme>Perseverance</theme>
          <theme>Personal growth / maturity</theme> 
-         <theme>Health / healing / medicine</theme>
+         <theme>Mental health</theme>
          <theme>Gender / gender expression</theme>
          <theme>Identity / self-image</theme>
          <theme>Sanity / madness</theme>
@@ -186,6 +192,7 @@
          <asset>Character dialogue / speech</asset>
          <asset>Text boxes</asset>
          <asset>Adaptive music</asset>
+         <asset>Adaptive lighting</asset>
          <asset>Idle animation</asset>
          <asset>Icons / buttons</asset>
          <asset>Foliage / terrain</asset>
@@ -193,35 +200,51 @@
          <asset>Character portrait</asset>
          <asset>Environment art / scenery</asset>
          <asset>Fonts / typography</asset>
-         <asset>Items / clothes / equipment</asset>
          <asset>Sprites</asset>
+         <asset>Sound effects / SFX</asset>
+         <asset>Tilesets</asset>
+         <asset>Particle effects</asset>
+         <asset>Visual effects / VFX</asset>
+         <asset>Menu and UI art</asset>
+         <asset>Photographs</asset>
+         <asset>Gauges</asset>
+         <asset>Level art</asset>
+         <!-- add expressive text -->
+         <!-- add flickering/visual distortion? -->
       </assets>
       <styles>
-         <style>Flat / superflat</style>
          <style>Low fidelity / lo-fi</style>
          <style>Pixel art</style>
          <style>Cartoon / anime</style>
+         <style>Glitch art</style>
       </styles>
       <interfaces>
-         <interface>Button prompt (contextual)</interface>
          <interface>Map / area map / world map</interface>
          <interface>Stage / level select</interface>
          <interface>Mode select screen</interface>
+         <interface>Dialogue / dialogue menu / speech screen</interface>
       </interfaces>
       <experiences>
          <experience></experience>
+         <!-- "the person resonsible for the gameplay should complete this element" -->
       </experiences>
       <transactions>
          <transaction>No transaction</transaction>
       </transactions>
       <metagamingTypes>
-         <metagamingType></metagamingType>
+         <metagamingType>Orthogame (no observable meta)</metagamingType>
       </metagamingTypes>
       <tropes>
-          <gameplayTrope></gameplayTrope>
-         <environmentTrope></environmentTrope>
-         <progressionTrope></progressionTrope>
-         <narrativeTrope></narrativeTrope>
+          <gameplayTrope>Some dexterity required</gameplayTrope>
+         <environmentTrope>Foreboding architecture / malevolent architecture</environmentTrope>
+         <environmentTrope>Notice this / shiny thing</environmentTrope>
+         <environmentTrope>Spikes of doom</environmentTrope>
+         <environmentTrope>Video game physics</environmentTrope>
+         <progressionTrope>Difficulty spike</progressionTrope>
+         <progressionTrope>Instant death</progressionTrope>
+         <progressionTrope>Safe space / bonfire</progressionTrope>
+         <narrativeTrope>Chase / chase scene</narrativeTrope>
+         <narrativeTrope>PC death is not dramatic</narrativeTrope>
          <characterTrope></characterTrope>
       </tropes>
       <contentWarning></contentWarning>
@@ -230,9 +253,17 @@
    <gameplayInstruction>
       <gameStudiesTopics>
          <gameStudiesTopic>Ludonarrative resonance</gameStudiesTopic>
+         <gameStudiesTopic>Canadian game studies</gameStudiesTopic>
+         <gameStudiesTopic>Death, dying, and necropolitics in games</gameStudiesTopic>
+         <gameStudiesTopic>Difficulty, failure, and frustration in games</gameStudiesTopic>
+         <gameStudiesTopic>Games by 2SLGBTQI+ developers</gameStudiesTopic>
+         <gameStudiesTopic>Games by women and femme developers</gameStudiesTopic>
+         <gameStudiesTopic>Gender and sexuality studies of games</gameStudiesTopic>
+         <gameStudiesTopic>Geography of video games and virtual spaces</gameStudiesTopic>
+         <gameStudiesTopic>Indie games / independent and self-published games</gameStudiesTopic>
       </gameStudiesTopics>
       <mediaStudiesTopics>        
-         <mediaStudiesTopic></mediaStudiesTopic>
+         <mediaStudiesTopic>Representation and intersectionality</mediaStudiesTopic>
       </mediaStudiesTopics>
       <gameplayInstructionNote></gameplayInstructionNote>
    </gameplayInstruction>
