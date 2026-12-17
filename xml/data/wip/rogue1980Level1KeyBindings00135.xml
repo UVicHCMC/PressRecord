@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameplayRecord xmlns="http://hcmc.uvic.ca/ns/PressRecord" xml:id="rogue1980Level1KeyBindings00135" status="Incomplete"> <!-- use status to record the metadata record status -->
+   <platformEdition>
+      <title>Rogue</title>
+      <release type="rtPort" year="1985"/> <!-- a release can have multiple types separated by whitespace, but only one release per record -->
+      <platforms>
+         <platform>Macintosh</platform>
+      </platforms>
+      <engines>
+         <engine></engine>
+      </engines>
+      <developers>
+         <developer>A.I. Design</developer>
+         <developerLocation>United States</developerLocation>
+      </developers>
+      <publishers>
+         <publisher type="">Epyx, Inc.</publisher>
+      </publishers>
+      <platformEditionNote></platformEditionNote>
+   </platformEdition>
+   <gameplayFile length="1:41" date=""> <!-- Clip length (MM:SS) and date recorded -->
+      <clipTitle></clipTitle>
+      <commentaryTypes>
+         <commentaryType>No commentary</commentaryType>
+      </commentaryTypes>
+      <chatTypes>
+         <chatType>No chat</chatType>
+      </chatTypes>
+      <gameplayAttribution></gameplayAttribution>
+      <metadataAttribution>Maya Roddick</metadataAttribution>
+      <filename>rogue1980Level1KeyBindingsReg00135.mp4</filename> <!--Video clip filename. Must match the XML file name except for the file type/extension--> 
+      <gameplayFileNote></gameplayFileNote>
+   </gameplayFile>
+   <gameplaySettings>
+      <inputDevices>
+         <inputDevice>Keyboard</inputDevice>
+      </inputDevices>
+      <connectivityTypes>
+         <connectivityType>Offline</connectivityType>
+      </connectivityTypes>
+      <numPlayers>1</numPlayers> <!-- Must be a number OR either '11-50' or '51 or more' -->
+      <gameplayModes>
+         <gameplayMode>Normal / moderate</gameplayMode>
+      </gameplayModes>
+      <language>English</language>
+      <accessibilityFeatures>
+         <accessibilityFeature>No accessibility features</accessibilityFeature>
+      </accessibilityFeatures>
+      <mods></mods>
+      <gameplaySettingsNote></gameplaySettingsNote>
+   </gameplaySettings>
+   <gameplayFootage>
+      <playTypes>
+         <playType>Single-player</playType>
+      </playTypes>
+      <gameplayGenres>
+         <gameplayGenre>Role-playing / RPG</gameplayGenre>
+         <gameplaySubgenre>Roguelike / roguelite</gameplaySubgenre>
+         <gameplaySubgenre>Dungeon crawl</gameplaySubgenre>
+      </gameplayGenres>
+      <narrativeGenres>
+         <narrativeGenre>Fantasy</narrativeGenre>
+         <narrativeSubgenre>Heroic fantasy / sword and sorcery</narrativeSubgenre>
+      </narrativeGenres>
+      <dimensionsPerspectives>
+         <dimensionPerspective>Top-down view / multiview projection</dimensionPerspective>
+         <dimensionPerspective>2D</dimensionPerspective>
+         <dimensionPerspective>Fixed screen</dimensionPerspective>
+      </dimensionsPerspectives>
+      <locations>
+         <location>Fictional</location>
+      </locations>
+      <timePeriods>
+         <timePeriod>Unspecified</timePeriod>
+         <timePeriod>Fictional</timePeriod>
+      </timePeriods>
+      <biomes>
+         <biome>Cave / subterranean</biome>
+         <biome>Ruins</biome>
+      </biomes>
+      <builtEnvs>
+         <builtEnv>Dungeon</builtEnv>
+      </builtEnvs>
+      <transportModes>
+         <transportMode>Land</transportMode>
+      </transportModes>
+      <items>
+         <item>Money / coins / cash</item>
+      </items>
+      <atmospheres>
+         <atmosphere>Dangerous</atmosphere>
+         <atmosphere>Bold</atmosphere>
+      </atmospheres>
+      <playerCharacters>
+         <playerCharacter>Blank slate / cipher (explicit)</playerCharacter>
+         <playerCharacter>Hero (explicit)</playerCharacter>
+         <playerCharacter>PC can die (explicit)</playerCharacter>
+         <playerCharacterNames>Nameless player character</playerCharacterNames>
+      </playerCharacters>
+      <nonPlayerCharacters>
+         <nonPlayerCharacter>No non-player character</nonPlayerCharacter>
+         <nonPlayerCharacterNames>No non-player characters</nonPlayerCharacterNames>
+      </nonPlayerCharacters>
+      <mechanics>
+         <mechanic>Attacking (melee)</mechanic>
+         <mechanic>Crawling / dungeon crawling</mechanic>
+         <mechanic>Exploring</mechanic>
+      </mechanics>
+      <timekeepingTypes>
+         <timekeepingType>Turn-based</timekeepingType>
+      </timekeepingTypes>
+      <progressionTypes>
+         <progressionType>Progression map / player path</progressionType>
+         <progressionType>Hit points</progressionType>
+      </progressionTypes>
+      <themes>
+         <theme>Heroism</theme>
+         <theme>Violence / combat / war</theme>
+      </themes>
+      <assets>
+         <asset>Fonts / typography</asset>
+         <asset>No audio</asset>
+         <asset>Sprites</asset>
+         <asset>Gauges</asset>
+      </assets>
+      <styles>
+         <style>ASCII art</style>
+      </styles>
+      <interfaces>
+         <interface>Button layouts screen</interface>
+      </interfaces>
+      <experiences>
+         <experience></experience>
+      </experiences>
+      <transactions>
+         <transaction>No transaction</transaction>
+      </transactions>
+      <metagamingTypes>
+         <metagamingType>Orthogame (no observable meta)</metagamingType>
+      </metagamingTypes>
+      <tropes>
+         <gameplayTrope>Adventurer is you</gameplayTrope>
+         <environmentTrope></environmentTrope>
+         <progressionTrope></progressionTrope>
+         <narrativeTrope></narrativeTrope>
+         <characterTrope></characterTrope>
+      </tropes>
+      <contentWarning>Gameplay includes flashing assets.</contentWarning>
+      <gameplayFootageNote></gameplayFootageNote>
+   </gameplayFootage>
+   <gameplayInstruction>
+      <gameStudiesTopics>
+         <gameStudiesTopic>Preservation / collections and emulations</gameStudiesTopic>
+      </gameStudiesTopics>
+      <mediaStudiesTopics>
+         <mediaStudiesTopic>Media aesthetics</mediaStudiesTopic>
+         <mediaStudiesTopic>Text</mediaStudiesTopic>
+      </mediaStudiesTopics>
+      <gameplayInstructionNote></gameplayInstructionNote>
+   </gameplayInstruction>
+</gameplayRecord>
