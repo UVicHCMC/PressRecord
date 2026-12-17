@@ -2,6 +2,10 @@
 
 Jentery, RAs, and the HCMC maintain this journal for the [Press Record](https://uvicpraxis.github.io/pressrecord.html) project.
 
+## 16 Dec 2026: Jentery
+
+IT, MR, and I started XML records for *Amnesia* and *Rogue*.
+
 ## 15 Dec 2026: Jentery 
 
 Updated template.xml in xml/data/wip
